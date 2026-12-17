@@ -1,0 +1,1001 @@
+Order_ID,Order_Date,Customer_Name,Product,Category,Region,Quantity,Sales_Amount,Profit,Payment_Mode,Discount,Month
+1,2025-11-24,Sneha Gupta,Headphones,Electronics,North,5,13265.02,1314.92,UPI,0.2,2025-11
+2,2025-02-17,Aarav Sharma,Desk,Furniture,South,1,11148.21,2337.09,Cash,0.15,2025-02
+3,2025-06-24,Diya Patel,Pen Set,Office Supplies,West,4,365.09,77.7,Net Banking,0.1,2025-06
+4,2025-03-05,Ishita Rao,Electric Kettle,Home Appliances,East,5,44780.68,4033.9,UPI,0.0,2025-03
+5,2025-04-30,Arjun Kumar,Monitor,Electronics,Central,5,25713.98,6027.37,Credit Card,0.1,2025-04
+6,2025-10-01,Diya Patel,Desk,Furniture,South,8,128302.57,34055.02,UPI,0.1,2025-10
+7,2025-06-11,Karthik Rao,Toaster,Home Appliances,South,2,8839.82,1476.59,Debit Card,0.15,2025-06
+8,2025-03-13,Arjun Kumar,Filing Cabinet,Furniture,North,5,38803.04,7453.9,UPI,0.05,2025-03
+9,2025-03-20,Aarav Sharma,Table Lamp,Furniture,North,2,17678.85,4762.18,Net Banking,0.2,2025-03
+10,2025-05-17,Meera Nair,Notebook,Office Supplies,Central,5,3439.97,1010.72,UPI,0.1,2025-05
+11,2025-11-17,Aisha Khan,Marker Pack,Office Supplies,East,4,1425.03,401.96,Cash,0.2,2025-11
+12,2025-01-10,Pooja Nair,Keyboard,Electronics,South,5,13828.23,3588.77,Credit Card,0.15,2025-01
+13,2025-12-04,Kabir Das,Ceiling Fan,Home Appliances,East,3,8948.91,2202.85,Cash,0.2,2025-12
+14,2025-12-10,Aarav Sharma,Stapler,Office Supplies,North,8,2206.48,462.16,UPI,0.05,2025-12
+15,2025-04-28,Varun Kumar,Headphones,Electronics,Central,6,7494.7,1792.26,Cash,0.05,2025-04
+16,2025-05-05,Ananya Iyer,Vacuum Cleaner,Home Appliances,North,4,26315.05,6003.52,Cash,0.0,2025-05
+17,2025-06-23,Arjun Kumar,Wireless Mouse,Electronics,West,4,10212.13,2781.65,Net Banking,0.05,2025-06
+18,2025-02-20,Rahul Verma,USB Hub,Electronics,North,1,9896.94,1839.83,Credit Card,0.15,2025-02
+19,2025-07-14,Nisha Kapoor,Monitor,Electronics,South,5,44619.83,10066.76,Credit Card,0.2,2025-07
+20,2025-06-01,Sanjay Das,Office Chair,Furniture,North,1,1426.59,163.54,Credit Card,0.2,2025-06
+21,2025-02-05,Varun Kumar,Wireless Mouse,Electronics,Central,7,10520.7,1031.41,Net Banking,0.2,2025-02
+22,2025-06-11,Arjun Kumar,Pen Set,Office Supplies,North,6,2954.89,840.32,Cash,0.1,2025-06
+23,2025-11-15,Meera Nair,Headphones,Electronics,West,4,24007.17,3872.26,Net Banking,0.05,2025-11
+24,2025-12-27,Ananya Iyer,Marker Pack,Office Supplies,Central,1,710.08,98.12,Credit Card,0.05,2025-12
+25,2025-05-20,Diya Patel,Marker Pack,Office Supplies,North,4,1762.43,238.36,Cash,0.15,2025-05
+26,2025-05-22,Pooja Nair,Headphones,Electronics,North,6,44965.78,10578.06,UPI,0.2,2025-05
+27,2025-02-08,Diya Patel,Filing Cabinet,Furniture,East,1,9737.24,1560.13,Credit Card,0.1,2025-02
+28,2025-12-16,Ishita Rao,Office Chair,Furniture,South,6,91240.56,25882.03,Credit Card,0.05,2025-12
+29,2025-07-31,Ananya Iyer,Wireless Mouse,Electronics,West,6,54135.44,7508.44,UPI,0.05,2025-07
+30,2025-08-29,Vikram Reddy,Desk,Furniture,North,8,113340.52,19002.96,Debit Card,0.05,2025-08
+31,2025-06-29,Aisha Khan,Ceiling Fan,Home Appliances,West,6,17569.01,1553.39,Debit Card,0.1,2025-06
+32,2025-06-10,Pooja Nair,Ceiling Fan,Home Appliances,South,2,21671.26,4212.51,Debit Card,0.0,2025-06
+33,2025-08-09,Priya Menon,Keyboard,Electronics,Central,6,41457.68,6291.63,Credit Card,0.15,2025-08
+34,2025-04-09,Varun Kumar,Vacuum Cleaner,Home Appliances,Central,3,1905.67,240.57,Debit Card,0.1,2025-04
+35,2025-08-27,Aisha Khan,Vacuum Cleaner,Home Appliances,East,4,44896.99,6394.81,UPI,0.0,2025-08
+36,2025-05-01,Varun Kumar,Pen Set,Office Supplies,South,4,3150.52,567.7,Cash,0.0,2025-05
+37,2025-09-11,Ishita Rao,Mixer Grinder,Home Appliances,South,3,35134.98,8827.75,Net Banking,0.0,2025-09
+38,2025-08-26,Aisha Khan,USB Hub,Electronics,East,4,35362.9,10514.68,Cash,0.2,2025-08
+39,2025-11-10,Vikram Reddy,Ceiling Fan,Home Appliances,Central,8,33488.93,8866.86,Cash,0.05,2025-11
+40,2025-11-17,Rohan Singh,Bookshelf,Furniture,South,8,36572.95,3574.17,Cash,0.2,2025-11
+41,2025-12-22,Varun Kumar,Desk,Furniture,North,2,11034.97,1828.33,Net Banking,0.15,2025-12
+42,2025-07-14,Pooja Nair,Electric Kettle,Home Appliances,Central,6,60724.42,14844.29,Credit Card,0.2,2025-07
+43,2025-09-07,Rohan Singh,Bookshelf,Furniture,Central,7,49797.49,13191.92,Net Banking,0.05,2025-09
+44,2025-01-14,Kabir Das,Ceiling Fan,Home Appliances,West,1,2968.86,485.12,Debit Card,0.1,2025-01
+45,2025-06-22,Arjun Kumar,Toaster,Home Appliances,North,7,53006.26,6855.24,UPI,0.1,2025-06
+46,2025-05-07,Kavya Shah,Office Chair,Furniture,South,3,22810.39,5334.95,Net Banking,0.15,2025-05
+47,2025-11-07,Kabir Das,Wireless Mouse,Electronics,North,5,7408.33,1239.15,Net Banking,0.15,2025-11
+48,2025-12-20,Sneha Gupta,Office Chair,Furniture,East,5,55635.4,8700.53,UPI,0.0,2025-12
+49,2025-09-17,Sneha Gupta,Notebook,Office Supplies,South,7,4580.34,1079.16,Net Banking,0.15,2025-09
+50,2025-11-30,Arjun Kumar,Marker Pack,Office Supplies,East,8,3695.16,970.94,Cash,0.05,2025-11
+51,2025-05-05,Aditya Joshi,Ceiling Fan,Home Appliances,East,7,48333.38,12350.3,Net Banking,0.1,2025-05
+52,2025-12-26,Nisha Kapoor,Marker Pack,Office Supplies,West,1,172.67,42.61,Cash,0.2,2025-12
+53,2025-01-09,Sneha Gupta,Keyboard,Electronics,Central,4,16481.96,3243.7,Debit Card,0.2,2025-01
+54,2025-06-30,Meera Nair,Toaster,Home Appliances,South,5,9638.53,2787.4,Credit Card,0.2,2025-06
+55,2025-09-05,Pooja Nair,Marker Pack,Office Supplies,South,5,1161.49,96.53,Debit Card,0.1,2025-09
+56,2025-01-24,Nisha Kapoor,USB Hub,Electronics,West,5,42601.5,8788.44,Cash,0.0,2025-01
+57,2025-06-24,Diya Patel,Office Chair,Furniture,South,5,45084.71,9330.04,Credit Card,0.0,2025-06
+58,2025-10-16,Rahul Verma,Notebook,Office Supplies,West,4,1888.09,473.25,Cash,0.05,2025-10
+59,2025-06-02,Arjun Kumar,Toaster,Home Appliances,South,1,3487.8,482.09,Credit Card,0.05,2025-06
+60,2025-03-30,Karthik Rao,Wireless Mouse,Electronics,North,1,4678.15,1101.85,Credit Card,0.1,2025-03
+61,2025-05-16,Priya Menon,Table Lamp,Furniture,Central,2,23878.63,2223.59,Net Banking,0.0,2025-05
+62,2025-05-28,Aisha Khan,Electric Kettle,Home Appliances,North,8,53425.92,9419.36,Cash,0.15,2025-05
+63,2025-06-15,Vikram Reddy,Notebook,Office Supplies,Central,2,1385.2,415.43,UPI,0.0,2025-06
+64,2025-03-31,Nisha Kapoor,Ceiling Fan,Home Appliances,East,8,66486.46,19493.31,Cash,0.15,2025-03
+65,2025-06-20,Arjun Kumar,Notebook,Office Supplies,East,3,604.62,53.25,Debit Card,0.2,2025-06
+66,2025-06-15,Nisha Kapoor,Monitor,Electronics,West,1,7256.78,1574.57,UPI,0.1,2025-06
+67,2025-04-15,Meera Nair,Marker Pack,Office Supplies,East,3,1362.37,348.56,Net Banking,0.2,2025-04
+68,2025-01-08,Priya Menon,Electric Kettle,Home Appliances,Central,4,9043.11,1714.96,Debit Card,0.05,2025-01
+69,2025-08-01,Vikram Reddy,Vacuum Cleaner,Home Appliances,West,4,35230.18,9515.18,Debit Card,0.05,2025-08
+70,2025-09-17,Nisha Kapoor,Notebook,Office Supplies,East,5,2263.57,403.46,Debit Card,0.05,2025-09
+71,2025-10-10,Nisha Kapoor,Vacuum Cleaner,Home Appliances,West,6,31500.06,2822.48,Cash,0.15,2025-10
+72,2025-12-06,Karthik Rao,Table Lamp,Furniture,North,1,14793.47,1508.0,Credit Card,0.15,2025-12
+73,2025-07-29,Pooja Nair,Office Chair,Furniture,West,8,42867.13,11462.17,Debit Card,0.0,2025-07
+74,2025-11-17,Sneha Gupta,Ceiling Fan,Home Appliances,North,1,4569.04,1116.16,UPI,0.05,2025-11
+75,2025-08-16,Sneha Gupta,Bookshelf,Furniture,Central,1,13768.99,1841.24,Credit Card,0.05,2025-08
+76,2025-03-29,Karthik Rao,Office Chair,Furniture,East,7,29406.52,6479.4,UPI,0.15,2025-03
+77,2025-08-27,Karthik Rao,Marker Pack,Office Supplies,East,3,2015.76,467.39,Credit Card,0.15,2025-08
+78,2025-07-16,Rahul Verma,Electric Kettle,Home Appliances,East,4,42798.76,12631.96,UPI,0.0,2025-07
+79,2025-10-17,Kabir Das,USB Hub,Electronics,Central,8,72559.06,9300.69,Debit Card,0.1,2025-10
+80,2025-12-14,Aditya Joshi,Office Chair,Furniture,West,1,8382.16,2347.99,Credit Card,0.0,2025-12
+81,2025-04-13,Priya Menon,Filing Cabinet,Furniture,East,6,84211.08,24659.07,UPI,0.15,2025-04
+82,2025-08-28,Rahul Verma,Wireless Mouse,Electronics,North,4,33253.18,5336.15,Debit Card,0.2,2025-08
+83,2025-10-02,Ishita Rao,Monitor,Electronics,West,6,44482.64,4618.91,UPI,0.1,2025-10
+84,2025-11-14,Diya Patel,Marker Pack,Office Supplies,North,4,1317.45,139.21,Debit Card,0.15,2025-11
+85,2025-09-10,Rohan Singh,Headphones,Electronics,West,4,34251.14,5898.32,UPI,0.2,2025-09
+86,2025-09-08,Kavya Shah,Toaster,Home Appliances,Central,1,3668.77,373.69,Debit Card,0.1,2025-09
+87,2025-02-01,Aisha Khan,Toaster,Home Appliances,North,4,7641.53,1690.12,UPI,0.05,2025-02
+88,2025-06-20,Rohan Singh,Desk,Furniture,Central,4,53050.69,8078.72,UPI,0.05,2025-06
+89,2025-05-22,Ishita Rao,Desk,Furniture,Central,5,12108.3,3073.05,Debit Card,0.1,2025-05
+90,2025-01-09,Sanjay Das,Bookshelf,Furniture,Central,1,6834.44,1716.56,UPI,0.15,2025-01
+91,2025-08-20,Nisha Kapoor,Filing Cabinet,Furniture,West,1,16430.53,1534.31,Cash,0.0,2025-08
+92,2025-12-18,Varun Kumar,Monitor,Electronics,Central,8,9685.03,2105.04,Debit Card,0.1,2025-12
+93,2025-07-15,Kabir Das,Stapler,Office Supplies,West,7,3845.24,917.42,Cash,0.2,2025-07
+94,2025-04-27,Rohan Singh,Toaster,Home Appliances,West,8,37217.43,6042.11,UPI,0.1,2025-04
+95,2025-02-16,Pooja Nair,Headphones,Electronics,East,7,9018.75,2619.56,UPI,0.2,2025-02
+96,2025-07-30,Nisha Kapoor,Stapler,Office Supplies,South,1,285.73,32.58,UPI,0.05,2025-07
+97,2025-06-29,Pooja Nair,Notebook,Office Supplies,North,5,2723.08,585.42,Net Banking,0.2,2025-06
+98,2025-12-03,Varun Kumar,Notebook,Office Supplies,West,3,2107.81,572.0,UPI,0.05,2025-12
+99,2025-03-14,Varun Kumar,Headphones,Electronics,Central,4,17374.45,4359.32,UPI,0.1,2025-03
+100,2025-01-27,Kabir Das,Desk,Furniture,Central,1,4658.14,797.1,UPI,0.15,2025-01
+101,2025-06-26,Aisha Khan,Electric Kettle,Home Appliances,North,5,24274.39,4052.8,UPI,0.05,2025-06
+102,2025-04-15,Rahul Verma,Pen Set,Office Supplies,Central,3,312.09,37.03,Credit Card,0.15,2025-04
+103,2025-09-14,Varun Kumar,Notebook,Office Supplies,West,7,279.92,57.85,Cash,0.1,2025-09
+104,2025-05-29,Ananya Iyer,Monitor,Electronics,South,1,10450.17,1038.63,Cash,0.1,2025-05
+105,2025-10-29,Ananya Iyer,Ceiling Fan,Home Appliances,Central,2,10379.47,1004.77,Net Banking,0.05,2025-10
+106,2025-04-10,Nisha Kapoor,Printer Paper,Office Supplies,West,3,545.7,64.92,Net Banking,0.0,2025-04
+107,2025-10-24,Vikram Reddy,Ceiling Fan,Home Appliances,Central,6,8550.12,1871.66,UPI,0.15,2025-10
+108,2025-06-30,Sanjay Das,Keyboard,Electronics,West,8,45576.08,9812.61,Cash,0.0,2025-06
+109,2025-10-25,Aditya Joshi,Monitor,Electronics,North,4,16790.23,4338.81,Net Banking,0.0,2025-10
+110,2025-11-27,Priya Menon,Office Chair,Furniture,West,4,64241.86,10408.94,Cash,0.1,2025-11
+111,2025-06-23,Aditya Joshi,Keyboard,Electronics,North,2,6866.31,1868.47,Net Banking,0.2,2025-06
+112,2025-12-06,Rahul Verma,Bookshelf,Furniture,East,5,64069.28,9489.17,Credit Card,0.0,2025-12
+113,2025-12-10,Rohan Singh,Monitor,Electronics,South,6,3619.22,442.42,UPI,0.15,2025-12
+114,2025-06-01,Aisha Khan,USB Hub,Electronics,South,1,7706.58,891.61,Cash,0.05,2025-06
+115,2025-01-23,Priya Menon,Toaster,Home Appliances,West,4,45251.71,8936.42,Credit Card,0.05,2025-01
+116,2025-07-08,Rohan Singh,Vacuum Cleaner,Home Appliances,East,5,14332.8,3673.17,UPI,0.05,2025-07
+117,2025-11-25,Sanjay Das,Toaster,Home Appliances,South,2,3608.89,505.3,Cash,0.05,2025-11
+118,2025-02-16,Kavya Shah,Table Lamp,Furniture,South,6,40474.76,12093.68,UPI,0.15,2025-02
+119,2025-06-13,Nisha Kapoor,Keyboard,Electronics,West,3,5934.83,1465.58,Net Banking,0.05,2025-06
+120,2025-01-03,Priya Menon,Headphones,Electronics,South,5,12665.13,1323.01,Debit Card,0.15,2025-01
+121,2025-03-04,Aarav Sharma,Wireless Mouse,Electronics,Central,7,46695.27,9865.9,Net Banking,0.15,2025-03
+122,2025-05-04,Kavya Shah,Bookshelf,Furniture,North,7,48079.05,9383.42,Net Banking,0.0,2025-05
+123,2025-10-06,Kavya Shah,Monitor,Electronics,South,8,7204.65,1826.19,UPI,0.1,2025-10
+124,2025-10-25,Nisha Kapoor,Pen Set,Office Supplies,South,1,446.21,131.98,Credit Card,0.15,2025-10
+125,2025-02-02,Pooja Nair,Electric Kettle,Home Appliances,West,5,23458.59,4536.53,Debit Card,0.1,2025-02
+126,2025-01-19,Rahul Verma,Bookshelf,Furniture,West,6,8760.04,1542.9,Cash,0.1,2025-01
+127,2025-06-23,Aisha Khan,Table Lamp,Furniture,South,8,98691.15,9608.96,Net Banking,0.15,2025-06
+128,2025-05-31,Kavya Shah,Notebook,Office Supplies,West,2,709.37,164.4,UPI,0.05,2025-05
+129,2025-06-30,Rohan Singh,Toaster,Home Appliances,Central,1,11547.89,3344.43,Cash,0.05,2025-06
+130,2025-01-18,Karthik Rao,Office Chair,Furniture,East,4,22722.72,2584.85,Debit Card,0.2,2025-01
+131,2025-08-16,Meera Nair,USB Hub,Electronics,West,3,19766.37,1694.0,Net Banking,0.0,2025-08
+132,2025-07-18,Rohan Singh,Keyboard,Electronics,North,5,36534.84,4531.75,Cash,0.15,2025-07
+133,2025-03-30,Meera Nair,Electric Kettle,Home Appliances,East,6,26201.77,7003.72,Net Banking,0.1,2025-03
+134,2025-04-25,Pooja Nair,Wireless Mouse,Electronics,South,3,8217.29,2110.25,Net Banking,0.15,2025-04
+135,2025-02-14,Aditya Joshi,Keyboard,Electronics,North,7,67173.92,6463.82,Cash,0.2,2025-02
+136,2025-08-27,Priya Menon,Pen Set,Office Supplies,South,3,1251.62,242.79,Credit Card,0.0,2025-08
+137,2025-06-15,Aisha Khan,Bookshelf,Furniture,Central,5,24274.46,5279.81,UPI,0.05,2025-06
+138,2025-09-15,Aarav Sharma,Filing Cabinet,Furniture,North,3,27698.5,2466.9,UPI,0.2,2025-09
+139,2025-11-25,Rahul Verma,Pen Set,Office Supplies,East,7,4501.52,838.4,Cash,0.1,2025-11
+140,2025-02-07,Kavya Shah,Wireless Mouse,Electronics,West,8,38013.48,9181.17,Credit Card,0.1,2025-02
+141,2025-07-09,Aisha Khan,Keyboard,Electronics,West,4,21111.97,6079.92,Credit Card,0.1,2025-07
+142,2025-03-23,Arjun Kumar,Marker Pack,Office Supplies,West,6,4303.24,815.13,Net Banking,0.1,2025-03
+143,2025-08-23,Aarav Sharma,Desk,Furniture,North,6,28760.57,4108.87,Cash,0.15,2025-08
+144,2025-03-10,Rahul Verma,Printer Paper,Office Supplies,Central,7,2627.06,376.96,Cash,0.2,2025-03
+145,2025-10-09,Rohan Singh,Marker Pack,Office Supplies,South,2,507.78,145.51,Net Banking,0.2,2025-10
+146,2025-09-18,Sanjay Das,Ceiling Fan,Home Appliances,South,1,6353.36,716.45,Debit Card,0.15,2025-09
+147,2025-11-10,Varun Kumar,Pen Set,Office Supplies,East,7,1458.3,287.45,Cash,0.2,2025-11
+148,2025-01-09,Vikram Reddy,Printer Paper,Office Supplies,Central,2,1287.0,271.97,Net Banking,0.0,2025-01
+149,2025-04-27,Ishita Rao,USB Hub,Electronics,North,8,18702.75,4877.03,Net Banking,0.05,2025-04
+150,2025-12-25,Nisha Kapoor,Wireless Mouse,Electronics,North,1,4457.55,1116.59,Credit Card,0.2,2025-12
+151,2025-09-23,Aditya Joshi,Filing Cabinet,Furniture,Central,6,46042.71,12922.68,Debit Card,0.15,2025-09
+152,2025-12-13,Kabir Das,Marker Pack,Office Supplies,West,8,3310.03,826.38,Debit Card,0.1,2025-12
+153,2025-09-03,Rohan Singh,Marker Pack,Office Supplies,East,5,1905.09,495.41,UPI,0.15,2025-09
+154,2025-05-28,Vikram Reddy,Keyboard,Electronics,South,8,57914.49,16520.99,UPI,0.1,2025-05
+155,2025-11-12,Nisha Kapoor,Desk,Furniture,North,1,8443.82,1289.07,Credit Card,0.15,2025-11
+156,2025-01-03,Arjun Kumar,Table Lamp,Furniture,Central,8,33845.14,9468.05,Credit Card,0.0,2025-01
+157,2025-10-01,Meera Nair,Wireless Mouse,Electronics,East,7,63342.61,16047.94,UPI,0.15,2025-10
+158,2025-01-05,Rohan Singh,Marker Pack,Office Supplies,Central,2,607.76,114.66,Cash,0.2,2025-01
+159,2025-05-20,Varun Kumar,Office Chair,Furniture,South,6,46943.97,11922.31,Credit Card,0.1,2025-05
+160,2025-11-09,Aarav Sharma,Vacuum Cleaner,Home Appliances,East,6,14638.05,4184.75,Cash,0.1,2025-11
+161,2025-05-01,Ananya Iyer,Toaster,Home Appliances,West,6,57271.73,5364.49,Debit Card,0.05,2025-05
+162,2025-03-23,Rohan Singh,Ceiling Fan,Home Appliances,West,5,28290.42,3627.07,Credit Card,0.05,2025-03
+163,2025-08-21,Arjun Kumar,Stapler,Office Supplies,Central,8,4260.58,1159.26,Cash,0.2,2025-08
+164,2025-09-28,Sanjay Das,Notebook,Office Supplies,West,2,796.53,92.56,UPI,0.05,2025-09
+165,2025-12-15,Varun Kumar,Filing Cabinet,Furniture,North,8,61302.12,10506.78,Net Banking,0.2,2025-12
+166,2025-08-25,Arjun Kumar,Notebook,Office Supplies,Central,7,1176.82,183.34,UPI,0.15,2025-08
+167,2025-02-05,Rahul Verma,Electric Kettle,Home Appliances,West,5,62433.21,10137.99,Cash,0.15,2025-02
+168,2025-07-12,Ishita Rao,USB Hub,Electronics,North,3,19237.54,2077.97,UPI,0.2,2025-07
+169,2025-06-02,Ananya Iyer,Ceiling Fan,Home Appliances,North,7,35595.53,4323.64,Cash,0.1,2025-06
+170,2025-11-11,Diya Patel,Wireless Mouse,Electronics,West,4,5095.38,681.97,Cash,0.0,2025-11
+171,2025-04-30,Aditya Joshi,Office Chair,Furniture,South,3,15593.39,3228.52,Debit Card,0.1,2025-04
+172,2025-03-15,Sneha Gupta,Table Lamp,Furniture,Central,5,49283.87,10730.01,Cash,0.05,2025-03
+173,2025-01-25,Ishita Rao,Stapler,Office Supplies,East,6,1252.38,230.66,Credit Card,0.2,2025-01
+174,2025-08-26,Arjun Kumar,USB Hub,Electronics,West,7,77336.45,11806.02,Debit Card,0.05,2025-08
+175,2025-02-17,Pooja Nair,Office Chair,Furniture,South,5,44821.9,10727.99,Cash,0.2,2025-02
+176,2025-04-17,Aisha Khan,Printer Paper,Office Supplies,South,1,510.8,143.63,Cash,0.15,2025-04
+177,2025-05-03,Nisha Kapoor,Printer Paper,Office Supplies,East,7,1591.54,290.49,Credit Card,0.15,2025-05
+178,2025-07-09,Sneha Gupta,Stapler,Office Supplies,East,1,113.89,23.62,Credit Card,0.2,2025-07
+179,2025-04-11,Nisha Kapoor,Pen Set,Office Supplies,West,7,2860.16,390.73,Cash,0.1,2025-04
+180,2025-03-28,Arjun Kumar,Pen Set,Office Supplies,North,3,2208.04,431.16,UPI,0.0,2025-03
+181,2025-07-31,Aisha Khan,Desk,Furniture,West,2,1531.58,337.41,Cash,0.2,2025-07
+182,2025-01-09,Sneha Gupta,USB Hub,Electronics,South,7,4454.0,848.43,UPI,0.0,2025-01
+183,2025-02-19,Rahul Verma,Desk,Furniture,West,4,20566.37,3333.22,Net Banking,0.0,2025-02
+184,2025-05-05,Nisha Kapoor,Bookshelf,Furniture,North,2,26454.33,4311.46,UPI,0.15,2025-05
+185,2025-12-26,Diya Patel,Office Chair,Furniture,South,8,95139.24,26339.69,Credit Card,0.0,2025-12
+186,2025-12-21,Aditya Joshi,Toaster,Home Appliances,North,1,8465.34,1011.25,Credit Card,0.0,2025-12
+187,2025-10-28,Rohan Singh,Table Lamp,Furniture,North,2,16800.13,2570.09,Net Banking,0.2,2025-10
+188,2025-06-27,Aditya Joshi,Headphones,Electronics,North,7,17750.07,2969.14,Debit Card,0.2,2025-06
+189,2025-08-19,Aisha Khan,Mixer Grinder,Home Appliances,East,6,46297.88,4576.67,Credit Card,0.15,2025-08
+190,2025-02-07,Aarav Sharma,Keyboard,Electronics,East,3,13149.0,1360.15,Cash,0.1,2025-02
+191,2025-07-04,Kavya Shah,Notebook,Office Supplies,Central,3,1376.64,118.08,UPI,0.0,2025-07
+192,2025-11-02,Meera Nair,Stapler,Office Supplies,West,1,90.46,18.62,Credit Card,0.05,2025-11
+193,2025-03-13,Kavya Shah,Printer Paper,Office Supplies,East,5,1549.97,390.88,Credit Card,0.15,2025-03
+194,2025-11-17,Aditya Joshi,Ceiling Fan,Home Appliances,West,4,20346.86,3328.25,Debit Card,0.2,2025-11
+195,2025-08-09,Priya Menon,Bookshelf,Furniture,West,6,65071.04,19073.59,Net Banking,0.15,2025-08
+196,2025-05-05,Meera Nair,Stapler,Office Supplies,Central,5,470.78,140.95,UPI,0.2,2025-05
+197,2025-08-25,Priya Menon,Table Lamp,Furniture,South,5,8455.5,935.34,Debit Card,0.15,2025-08
+198,2025-12-04,Sneha Gupta,Table Lamp,Furniture,Central,7,99904.28,28289.8,UPI,0.2,2025-12
+199,2025-07-04,Aditya Joshi,Headphones,Electronics,West,4,27412.23,8023.52,UPI,0.15,2025-07
+200,2025-01-06,Karthik Rao,Keyboard,Electronics,Central,4,21667.44,3516.76,Net Banking,0.15,2025-01
+201,2025-03-19,Aditya Joshi,Notebook,Office Supplies,West,8,5856.03,917.24,Credit Card,0.05,2025-03
+202,2025-09-24,Ananya Iyer,Toaster,Home Appliances,North,8,13284.74,3430.66,Debit Card,0.0,2025-09
+203,2025-11-28,Rahul Verma,Wireless Mouse,Electronics,South,4,21875.36,2865.85,Credit Card,0.15,2025-11
+204,2025-11-24,Kabir Das,Vacuum Cleaner,Home Appliances,East,1,6842.61,1608.3,UPI,0.0,2025-11
+205,2025-10-23,Aditya Joshi,USB Hub,Electronics,Central,3,12001.88,2353.54,Cash,0.15,2025-10
+206,2025-11-09,Varun Kumar,Ceiling Fan,Home Appliances,North,2,22205.62,6264.43,Credit Card,0.1,2025-11
+207,2025-06-10,Rahul Verma,Wireless Mouse,Electronics,West,5,7379.65,814.2,Credit Card,0.2,2025-06
+208,2025-09-07,Aarav Sharma,Filing Cabinet,Furniture,West,3,9639.3,2606.61,Credit Card,0.0,2025-09
+209,2025-04-10,Aarav Sharma,Ceiling Fan,Home Appliances,South,8,53557.81,5258.71,Debit Card,0.05,2025-04
+210,2025-01-17,Varun Kumar,Pen Set,Office Supplies,North,5,2406.96,463.04,Debit Card,0.2,2025-01
+211,2025-10-06,Diya Patel,Marker Pack,Office Supplies,West,1,188.37,27.41,Debit Card,0.05,2025-10
+212,2025-06-28,Aisha Khan,Monitor,Electronics,West,2,16955.58,4568.35,Credit Card,0.1,2025-06
+213,2025-11-12,Priya Menon,Desk,Furniture,East,4,40300.05,6093.52,Net Banking,0.05,2025-11
+214,2025-05-17,Aditya Joshi,Wireless Mouse,Electronics,South,7,73587.84,9929.13,Cash,0.05,2025-05
+215,2025-09-08,Vikram Reddy,Filing Cabinet,Furniture,East,5,36264.82,6115.23,Cash,0.0,2025-09
+216,2025-09-07,Pooja Nair,Marker Pack,Office Supplies,West,1,91.55,24.45,Credit Card,0.1,2025-09
+217,2025-08-08,Diya Patel,Table Lamp,Furniture,North,5,24130.65,6115.35,UPI,0.15,2025-08
+218,2025-11-17,Rohan Singh,Electric Kettle,Home Appliances,East,2,25301.58,3150.3,Credit Card,0.15,2025-11
+219,2025-05-21,Ishita Rao,Keyboard,Electronics,West,5,6515.26,1561.82,UPI,0.1,2025-05
+220,2025-12-27,Aditya Joshi,Headphones,Electronics,North,4,23933.11,1957.1,Cash,0.0,2025-12
+221,2025-12-22,Rohan Singh,Table Lamp,Furniture,West,2,4205.69,1151.59,Credit Card,0.1,2025-12
+222,2025-11-25,Aisha Khan,Office Chair,Furniture,West,1,3441.66,971.84,Credit Card,0.05,2025-11
+223,2025-02-14,Arjun Kumar,Wireless Mouse,Electronics,South,2,13832.19,1860.61,Net Banking,0.05,2025-02
+224,2025-11-04,Ishita Rao,Notebook,Office Supplies,West,5,876.29,221.21,Cash,0.0,2025-11
+225,2025-02-27,Varun Kumar,Table Lamp,Furniture,West,2,33471.14,5526.23,Debit Card,0.05,2025-02
+226,2025-10-07,Rahul Verma,Table Lamp,Furniture,Central,2,3923.12,1132.64,Debit Card,0.0,2025-10
+227,2025-11-18,Kabir Das,Vacuum Cleaner,Home Appliances,South,7,29407.07,2863.8,Net Banking,0.1,2025-11
+228,2025-06-17,Sneha Gupta,Ceiling Fan,Home Appliances,North,2,7813.78,773.3,Cash,0.05,2025-06
+229,2025-11-10,Vikram Reddy,Keyboard,Electronics,South,3,5058.7,986.76,Debit Card,0.1,2025-11
+230,2025-03-06,Nisha Kapoor,Notebook,Office Supplies,West,1,346.7,75.6,Net Banking,0.2,2025-03
+231,2025-07-04,Sanjay Das,Monitor,Electronics,North,3,14185.23,1847.61,UPI,0.0,2025-07
+232,2025-01-07,Sneha Gupta,Office Chair,Furniture,South,8,133023.17,26821.5,Debit Card,0.0,2025-01
+233,2025-05-08,Sanjay Das,Toaster,Home Appliances,North,5,51642.79,6169.03,Cash,0.0,2025-05
+234,2025-02-05,Aisha Khan,Toaster,Home Appliances,South,5,14278.39,3606.6,Cash,0.2,2025-02
+235,2025-07-08,Aarav Sharma,Mixer Grinder,Home Appliances,West,4,33776.39,9768.74,Debit Card,0.0,2025-07
+236,2025-02-23,Ishita Rao,Filing Cabinet,Furniture,Central,4,62396.58,6268.73,Cash,0.1,2025-02
+237,2025-12-25,Sneha Gupta,Stapler,Office Supplies,South,2,833.05,170.71,Credit Card,0.2,2025-12
+238,2025-05-30,Rohan Singh,Printer Paper,Office Supplies,Central,7,1924.33,553.4,UPI,0.0,2025-05
+239,2025-03-21,Karthik Rao,Wireless Mouse,Electronics,East,8,44533.22,7990.23,UPI,0.05,2025-03
+240,2025-02-16,Diya Patel,Bookshelf,Furniture,East,1,13979.75,2337.05,Debit Card,0.1,2025-02
+241,2025-03-31,Diya Patel,Monitor,Electronics,South,8,52390.36,5591.08,Credit Card,0.05,2025-03
+242,2025-04-12,Karthik Rao,Toaster,Home Appliances,South,2,2023.49,249.91,UPI,0.0,2025-04
+243,2025-06-19,Sneha Gupta,Headphones,Electronics,South,8,7359.87,636.53,Debit Card,0.15,2025-06
+244,2025-04-20,Pooja Nair,Bookshelf,Furniture,West,5,15104.07,2866.09,UPI,0.1,2025-04
+245,2025-02-14,Rahul Verma,Stapler,Office Supplies,East,3,1545.22,393.82,Cash,0.2,2025-02
+246,2025-10-06,Nisha Kapoor,Toaster,Home Appliances,Central,6,20692.74,1922.15,Debit Card,0.1,2025-10
+247,2025-10-27,Ishita Rao,Desk,Furniture,Central,2,9895.66,2455.02,Cash,0.0,2025-10
+248,2025-07-01,Kavya Shah,Desk,Furniture,Central,4,58667.26,13772.7,Net Banking,0.0,2025-07
+249,2025-03-14,Aarav Sharma,Table Lamp,Furniture,East,5,7264.88,1422.6,Net Banking,0.0,2025-03
+250,2025-04-14,Rohan Singh,Bookshelf,Furniture,North,3,36772.05,8642.65,Net Banking,0.2,2025-04
+251,2025-07-06,Nisha Kapoor,Keyboard,Electronics,East,7,43073.19,10949.44,Credit Card,0.15,2025-07
+252,2025-12-29,Varun Kumar,Pen Set,Office Supplies,West,3,770.33,222.42,Net Banking,0.0,2025-12
+253,2025-01-17,Arjun Kumar,Filing Cabinet,Furniture,South,6,88951.88,9868.46,Debit Card,0.15,2025-01
+254,2025-06-13,Aarav Sharma,Office Chair,Furniture,North,6,28952.93,7329.27,Cash,0.1,2025-06
+255,2025-08-13,Varun Kumar,Mixer Grinder,Home Appliances,South,7,12795.05,3243.81,Credit Card,0.15,2025-08
+256,2025-08-20,Arjun Kumar,Headphones,Electronics,Central,5,3106.31,358.47,UPI,0.15,2025-08
+257,2025-06-23,Kabir Das,Electric Kettle,Home Appliances,West,7,20626.09,3152.51,Net Banking,0.0,2025-06
+258,2025-10-04,Aarav Sharma,Printer Paper,Office Supplies,West,5,2233.74,205.48,UPI,0.05,2025-10
+259,2025-05-31,Rahul Verma,Mixer Grinder,Home Appliances,West,2,3743.37,553.41,Cash,0.0,2025-05
+260,2025-12-05,Vikram Reddy,Notebook,Office Supplies,South,7,1980.96,350.12,Debit Card,0.1,2025-12
+261,2025-10-16,Diya Patel,Wireless Mouse,Electronics,West,2,2377.02,309.14,Net Banking,0.2,2025-10
+262,2025-08-03,Sanjay Das,Ceiling Fan,Home Appliances,Central,4,34926.63,7183.3,Net Banking,0.2,2025-08
+263,2025-03-17,Sneha Gupta,Monitor,Electronics,South,3,34242.62,5928.85,Credit Card,0.0,2025-03
+264,2025-11-01,Aarav Sharma,Printer Paper,Office Supplies,Central,2,728.13,131.64,Net Banking,0.2,2025-11
+265,2025-09-25,Varun Kumar,Electric Kettle,Home Appliances,North,7,101479.65,28767.88,Debit Card,0.0,2025-09
+266,2025-10-02,Aisha Khan,Stapler,Office Supplies,Central,5,2245.05,378.64,Cash,0.1,2025-10
+267,2025-01-20,Priya Menon,Toaster,Home Appliances,East,4,21693.25,5636.45,Debit Card,0.1,2025-01
+268,2025-09-09,Arjun Kumar,Wireless Mouse,Electronics,South,3,10086.59,2149.41,Cash,0.15,2025-09
+269,2025-04-19,Sanjay Das,Vacuum Cleaner,Home Appliances,Central,6,24715.49,4170.61,UPI,0.2,2025-04
+270,2025-03-30,Karthik Rao,Desk,Furniture,Central,1,7785.83,1253.81,Cash,0.1,2025-03
+271,2025-11-22,Kavya Shah,Headphones,Electronics,South,4,15306.78,3081.15,Debit Card,0.2,2025-11
+272,2025-12-19,Kabir Das,Keyboard,Electronics,East,1,4698.23,1045.0,Cash,0.05,2025-12
+273,2025-09-20,Priya Menon,Headphones,Electronics,East,8,79073.48,16908.73,Cash,0.1,2025-09
+274,2025-07-12,Sanjay Das,Stapler,Office Supplies,East,5,1723.57,176.68,Net Banking,0.2,2025-07
+275,2025-11-28,Priya Menon,Printer Paper,Office Supplies,South,2,437.2,60.09,Credit Card,0.1,2025-11
+276,2025-09-22,Sneha Gupta,Office Chair,Furniture,West,7,78806.69,10802.33,Cash,0.1,2025-09
+277,2025-01-19,Meera Nair,Bookshelf,Furniture,Central,4,42404.37,8125.07,Credit Card,0.1,2025-01
+278,2025-05-31,Ishita Rao,Monitor,Electronics,East,3,24355.53,5455.04,Credit Card,0.1,2025-05
+279,2025-06-07,Aisha Khan,Toaster,Home Appliances,North,6,35657.63,7404.98,Cash,0.2,2025-06
+280,2025-04-10,Varun Kumar,Monitor,Electronics,West,5,23628.3,4017.34,Credit Card,0.1,2025-04
+281,2025-06-11,Meera Nair,Office Chair,Furniture,Central,8,120837.46,16938.53,Credit Card,0.15,2025-06
+282,2025-09-08,Kavya Shah,Wireless Mouse,Electronics,North,7,54495.75,10759.21,Debit Card,0.0,2025-09
+283,2025-09-29,Sanjay Das,Office Chair,Furniture,Central,1,4825.77,495.1,Debit Card,0.05,2025-09
+284,2025-03-27,Rohan Singh,Headphones,Electronics,East,5,48481.14,13349.49,Cash,0.15,2025-03
+285,2025-07-03,Meera Nair,Desk,Furniture,North,7,32608.29,6839.02,Debit Card,0.0,2025-07
+286,2025-12-31,Aarav Sharma,Monitor,Electronics,North,5,46846.86,10483.62,UPI,0.0,2025-12
+287,2025-08-02,Ananya Iyer,Vacuum Cleaner,Home Appliances,Central,2,21282.49,3112.47,Debit Card,0.0,2025-08
+288,2025-11-15,Kabir Das,Table Lamp,Furniture,East,2,19421.49,2402.48,Net Banking,0.15,2025-11
+289,2025-04-14,Aarav Sharma,Stapler,Office Supplies,North,5,3106.64,474.49,UPI,0.15,2025-04
+290,2025-02-26,Priya Menon,Mixer Grinder,Home Appliances,East,2,25912.86,4676.89,Cash,0.05,2025-02
+291,2025-01-26,Diya Patel,Wireless Mouse,Electronics,North,1,10300.86,1039.35,Credit Card,0.0,2025-01
+292,2025-12-06,Meera Nair,Bookshelf,Furniture,North,6,93028.68,24121.61,Cash,0.1,2025-12
+293,2025-07-24,Diya Patel,Toaster,Home Appliances,South,7,88920.95,9325.36,UPI,0.05,2025-07
+294,2025-08-02,Nisha Kapoor,Ceiling Fan,Home Appliances,North,8,8451.75,1574.37,Cash,0.05,2025-08
+295,2025-08-14,Ishita Rao,Headphones,Electronics,East,5,32128.78,7686.17,Net Banking,0.2,2025-08
+296,2025-09-25,Aisha Khan,Monitor,Electronics,North,4,19335.02,5341.37,UPI,0.2,2025-09
+297,2025-11-26,Vikram Reddy,Filing Cabinet,Furniture,North,8,119730.01,18294.37,Net Banking,0.05,2025-11
+298,2025-04-25,Ananya Iyer,Vacuum Cleaner,Home Appliances,West,4,6659.53,1187.76,UPI,0.15,2025-04
+299,2025-02-22,Sanjay Das,Vacuum Cleaner,Home Appliances,Central,1,7472.09,1645.79,Credit Card,0.2,2025-02
+300,2025-12-02,Kavya Shah,Toaster,Home Appliances,West,6,26146.6,5542.8,UPI,0.2,2025-12
+301,2025-02-19,Diya Patel,Office Chair,Furniture,South,6,63174.45,14811.95,Cash,0.1,2025-02
+302,2025-03-13,Kabir Das,Electric Kettle,Home Appliances,East,5,26853.28,7019.5,UPI,0.15,2025-03
+303,2025-08-01,Aarav Sharma,USB Hub,Electronics,Central,2,17821.37,5204.7,UPI,0.05,2025-08
+304,2025-10-11,Rohan Singh,Ceiling Fan,Home Appliances,North,8,80506.75,19378.69,Cash,0.05,2025-10
+305,2025-12-03,Priya Menon,Marker Pack,Office Supplies,West,7,3351.26,978.54,Credit Card,0.15,2025-12
+306,2025-03-12,Kabir Das,Ceiling Fan,Home Appliances,South,5,44946.02,9850.74,Net Banking,0.2,2025-03
+307,2025-05-29,Varun Kumar,Pen Set,Office Supplies,Central,3,751.23,153.03,Cash,0.1,2025-05
+308,2025-12-12,Meera Nair,Stapler,Office Supplies,East,1,134.81,18.7,Debit Card,0.05,2025-12
+309,2025-03-16,Pooja Nair,Keyboard,Electronics,West,4,29332.26,7927.49,Credit Card,0.2,2025-03
+310,2025-09-19,Vikram Reddy,Notebook,Office Supplies,South,7,4375.74,401.85,Net Banking,0.2,2025-09
+311,2025-08-15,Meera Nair,Bookshelf,Furniture,Central,4,69543.14,8424.1,UPI,0.0,2025-08
+312,2025-07-13,Rohan Singh,Monitor,Electronics,North,5,31053.98,5670.24,Credit Card,0.1,2025-07
+313,2025-06-15,Meera Nair,USB Hub,Electronics,Central,5,27636.01,5405.24,UPI,0.1,2025-06
+314,2025-09-16,Aisha Khan,Table Lamp,Furniture,Central,7,29009.03,4194.31,Cash,0.1,2025-09
+315,2025-10-15,Aditya Joshi,Headphones,Electronics,West,6,33751.04,7768.18,UPI,0.0,2025-10
+316,2025-07-17,Diya Patel,Marker Pack,Office Supplies,East,5,2493.12,443.83,Credit Card,0.2,2025-07
+317,2025-06-14,Kabir Das,Headphones,Electronics,West,3,33270.13,7568.08,UPI,0.05,2025-06
+318,2025-04-16,Pooja Nair,Electric Kettle,Home Appliances,North,3,4980.22,1268.6,Net Banking,0.05,2025-04
+319,2025-04-27,Aisha Khan,Stapler,Office Supplies,North,7,1915.42,378.61,Net Banking,0.0,2025-04
+320,2025-01-24,Aarav Sharma,Keyboard,Electronics,West,2,6516.3,1068.09,Credit Card,0.15,2025-01
+321,2025-10-01,Kavya Shah,Desk,Furniture,North,7,97088.29,22233.57,Net Banking,0.1,2025-10
+322,2025-10-12,Kavya Shah,Office Chair,Furniture,South,1,9956.21,1256.59,Cash,0.1,2025-10
+323,2025-11-27,Pooja Nair,Desk,Furniture,West,3,36378.42,9731.05,Net Banking,0.2,2025-11
+324,2025-02-07,Ishita Rao,Notebook,Office Supplies,North,5,1924.4,438.16,Debit Card,0.05,2025-02
+325,2025-11-14,Kavya Shah,Wireless Mouse,Electronics,East,6,34698.2,7093.06,Cash,0.05,2025-11
+326,2025-03-28,Aditya Joshi,Keyboard,Electronics,West,4,34326.33,3760.36,Cash,0.1,2025-03
+327,2025-08-17,Kabir Das,Printer Paper,Office Supplies,East,8,3777.99,1043.05,UPI,0.05,2025-08
+328,2025-02-08,Pooja Nair,USB Hub,Electronics,Central,1,9845.39,1982.38,Cash,0.0,2025-02
+329,2025-12-01,Arjun Kumar,Bookshelf,Furniture,West,7,83781.3,15939.15,Debit Card,0.15,2025-12
+330,2025-09-15,Rohan Singh,Wireless Mouse,Electronics,West,3,22098.89,4973.82,Debit Card,0.2,2025-09
+331,2025-01-21,Karthik Rao,Table Lamp,Furniture,North,4,25755.43,4259.45,UPI,0.1,2025-01
+332,2025-11-29,Arjun Kumar,Notebook,Office Supplies,Central,5,1908.89,306.12,Debit Card,0.15,2025-11
+333,2025-07-12,Rohan Singh,Filing Cabinet,Furniture,West,7,88058.74,7172.52,Credit Card,0.2,2025-07
+334,2025-04-28,Sneha Gupta,USB Hub,Electronics,East,5,14662.23,3305.51,UPI,0.0,2025-04
+335,2025-09-04,Meera Nair,Vacuum Cleaner,Home Appliances,South,4,15901.04,3278.27,Net Banking,0.05,2025-09
+336,2025-01-21,Priya Menon,Office Chair,Furniture,North,3,9351.95,2060.02,Credit Card,0.2,2025-01
+337,2025-08-18,Sanjay Das,Vacuum Cleaner,Home Appliances,East,3,25740.74,5588.48,Credit Card,0.05,2025-08
+338,2025-12-18,Rohan Singh,Stapler,Office Supplies,Central,2,181.76,41.91,UPI,0.2,2025-12
+339,2025-04-01,Pooja Nair,Ceiling Fan,Home Appliances,North,1,1930.99,537.66,Cash,0.05,2025-04
+340,2025-09-25,Varun Kumar,Toaster,Home Appliances,North,1,6455.21,1014.2,Cash,0.15,2025-09
+341,2025-03-10,Aarav Sharma,Stapler,Office Supplies,Central,4,1766.47,214.78,Net Banking,0.1,2025-03
+342,2025-03-02,Pooja Nair,Monitor,Electronics,West,4,26909.82,3654.33,Net Banking,0.2,2025-03
+343,2025-07-07,Priya Menon,Stapler,Office Supplies,Central,4,1284.8,239.52,Debit Card,0.2,2025-07
+344,2025-12-28,Aditya Joshi,Mixer Grinder,Home Appliances,Central,2,5725.97,1098.44,Net Banking,0.05,2025-12
+345,2025-12-23,Arjun Kumar,Wireless Mouse,Electronics,East,7,64918.33,11411.54,Credit Card,0.2,2025-12
+346,2025-07-09,Aisha Khan,USB Hub,Electronics,North,1,7948.52,1880.25,Credit Card,0.1,2025-07
+347,2025-11-24,Sanjay Das,Vacuum Cleaner,Home Appliances,Central,1,4789.89,1209.31,Credit Card,0.0,2025-11
+348,2025-11-11,Rahul Verma,Office Chair,Furniture,West,6,4105.2,647.34,Net Banking,0.15,2025-11
+349,2025-04-13,Vikram Reddy,Headphones,Electronics,South,2,12276.57,3583.82,Net Banking,0.1,2025-04
+350,2025-04-10,Ananya Iyer,Vacuum Cleaner,Home Appliances,Central,1,1561.61,241.73,Debit Card,0.1,2025-04
+351,2025-10-03,Varun Kumar,Stapler,Office Supplies,North,7,3648.86,839.06,Cash,0.15,2025-10
+352,2025-03-01,Kavya Shah,Notebook,Office Supplies,Central,7,3472.7,592.91,Net Banking,0.1,2025-03
+353,2025-01-05,Kavya Shah,Pen Set,Office Supplies,South,5,3145.58,581.44,Net Banking,0.05,2025-01
+354,2025-05-18,Ishita Rao,Desk,Furniture,Central,8,36781.07,4583.24,Debit Card,0.05,2025-05
+355,2025-03-21,Nisha Kapoor,Headphones,Electronics,East,2,13234.94,3848.17,Net Banking,0.2,2025-03
+356,2025-06-11,Rohan Singh,Ceiling Fan,Home Appliances,North,5,22362.11,5479.55,Net Banking,0.05,2025-06
+357,2025-08-05,Karthik Rao,Ceiling Fan,Home Appliances,East,1,3199.65,747.48,UPI,0.0,2025-08
+358,2025-01-07,Aisha Khan,Table Lamp,Furniture,East,2,21545.59,3000.65,Debit Card,0.05,2025-01
+359,2025-04-05,Rohan Singh,Vacuum Cleaner,Home Appliances,Central,4,21856.82,2613.54,Credit Card,0.15,2025-04
+360,2025-02-21,Meera Nair,Pen Set,Office Supplies,West,7,3843.87,988.82,Cash,0.15,2025-02
+361,2025-03-10,Vikram Reddy,Stapler,Office Supplies,West,5,317.0,29.55,UPI,0.05,2025-03
+362,2025-08-19,Aisha Khan,Printer Paper,Office Supplies,South,6,3333.93,355.64,Net Banking,0.15,2025-08
+363,2025-10-22,Priya Menon,Bookshelf,Furniture,West,6,57477.88,9416.92,Credit Card,0.0,2025-10
+364,2025-03-27,Vikram Reddy,Stapler,Office Supplies,Central,7,974.86,218.04,Cash,0.1,2025-03
+365,2025-05-19,Arjun Kumar,Toaster,Home Appliances,South,8,79971.44,22943.5,Credit Card,0.1,2025-05
+366,2025-07-23,Arjun Kumar,Headphones,Electronics,North,2,18037.0,4478.57,Debit Card,0.2,2025-07
+367,2025-11-13,Meera Nair,Office Chair,Furniture,North,7,33617.21,6585.05,UPI,0.05,2025-11
+368,2025-12-06,Pooja Nair,Printer Paper,Office Supplies,South,8,5698.78,1671.45,Net Banking,0.05,2025-12
+369,2025-11-02,Arjun Kumar,Ceiling Fan,Home Appliances,West,7,31721.24,4122.75,Debit Card,0.2,2025-11
+370,2025-07-07,Pooja Nair,Toaster,Home Appliances,North,3,34629.21,4955.01,Cash,0.1,2025-07
+371,2025-09-02,Pooja Nair,Notebook,Office Supplies,West,7,4279.35,729.98,Cash,0.05,2025-09
+372,2025-05-08,Vikram Reddy,Table Lamp,Furniture,East,7,12109.48,3120.21,Net Banking,0.2,2025-05
+373,2025-05-18,Nisha Kapoor,Mixer Grinder,Home Appliances,South,2,17160.35,4017.31,Debit Card,0.1,2025-05
+374,2025-01-10,Rohan Singh,Office Chair,Furniture,North,1,2559.1,335.8,Cash,0.0,2025-01
+375,2025-04-22,Rohan Singh,Stapler,Office Supplies,North,5,1579.88,241.18,Debit Card,0.0,2025-04
+376,2025-07-20,Ishita Rao,USB Hub,Electronics,West,8,20707.54,2212.22,Cash,0.0,2025-07
+377,2025-05-07,Priya Menon,Wireless Mouse,Electronics,East,8,60902.24,14002.48,Credit Card,0.15,2025-05
+378,2025-11-19,Ishita Rao,USB Hub,Electronics,West,2,6484.88,1907.33,Debit Card,0.05,2025-11
+379,2025-01-08,Rohan Singh,Bookshelf,Furniture,East,2,8467.93,1959.9,UPI,0.15,2025-01
+380,2025-05-08,Rohan Singh,Table Lamp,Furniture,Central,2,13241.72,1233.47,UPI,0.0,2025-05
+381,2025-03-06,Aarav Sharma,Mixer Grinder,Home Appliances,West,6,62316.97,15037.18,Debit Card,0.15,2025-03
+382,2025-03-10,Kavya Shah,Notebook,Office Supplies,East,8,2866.59,347.02,Cash,0.2,2025-03
+383,2025-05-21,Meera Nair,Office Chair,Furniture,North,3,35745.6,5840.46,Net Banking,0.2,2025-05
+384,2025-07-06,Rohan Singh,Bookshelf,Furniture,Central,2,17119.08,4253.43,Debit Card,0.15,2025-07
+385,2025-06-15,Kabir Das,Toaster,Home Appliances,North,2,26810.02,7296.84,Cash,0.05,2025-06
+386,2025-04-09,Arjun Kumar,Headphones,Electronics,North,7,50816.39,6532.9,Credit Card,0.1,2025-04
+387,2025-12-02,Diya Patel,Electric Kettle,Home Appliances,Central,8,95994.84,25039.85,Debit Card,0.15,2025-12
+388,2025-09-28,Kabir Das,Headphones,Electronics,South,5,6632.22,1306.32,Net Banking,0.05,2025-09
+389,2025-12-03,Karthik Rao,Filing Cabinet,Furniture,West,3,24960.09,3962.46,UPI,0.2,2025-12
+390,2025-03-27,Pooja Nair,Filing Cabinet,Furniture,East,7,76290.16,21250.37,Debit Card,0.1,2025-03
+391,2025-07-31,Karthik Rao,Toaster,Home Appliances,West,4,50198.04,7991.62,Cash,0.1,2025-07
+392,2025-01-01,Aditya Joshi,Keyboard,Electronics,North,1,6129.88,780.09,Debit Card,0.05,2025-01
+393,2025-10-11,Priya Menon,Office Chair,Furniture,North,1,3310.79,434.57,Net Banking,0.05,2025-10
+394,2025-07-24,Ananya Iyer,Office Chair,Furniture,Central,6,18114.83,4715.17,Debit Card,0.2,2025-07
+395,2025-01-20,Ishita Rao,Electric Kettle,Home Appliances,Central,1,6910.55,1875.2,UPI,0.0,2025-01
+396,2025-11-21,Rahul Verma,Electric Kettle,Home Appliances,West,5,25525.04,2902.29,Net Banking,0.05,2025-11
+397,2025-10-22,Pooja Nair,Wireless Mouse,Electronics,West,7,21462.02,5236.07,Debit Card,0.2,2025-10
+398,2025-02-13,Varun Kumar,Ceiling Fan,Home Appliances,South,7,51752.72,8641.16,Net Banking,0.15,2025-02
+399,2025-11-12,Sneha Gupta,Desk,Furniture,East,2,16394.26,3734.36,Debit Card,0.0,2025-11
+400,2025-04-08,Karthik Rao,Printer Paper,Office Supplies,North,1,254.39,55.23,Credit Card,0.15,2025-04
+401,2025-04-13,Ananya Iyer,Pen Set,Office Supplies,East,2,1369.23,113.68,Cash,0.1,2025-04
+402,2025-08-30,Rohan Singh,Keyboard,Electronics,North,4,28832.48,5370.5,Cash,0.2,2025-08
+403,2025-10-26,Aarav Sharma,Keyboard,Electronics,North,3,3037.73,680.59,Cash,0.15,2025-10
+404,2025-12-05,Ananya Iyer,Printer Paper,Office Supplies,East,2,901.08,172.9,Cash,0.15,2025-12
+405,2025-11-02,Priya Menon,Wireless Mouse,Electronics,East,4,23778.44,6726.91,Cash,0.05,2025-11
+406,2025-07-21,Diya Patel,Office Chair,Furniture,East,6,33180.02,4668.2,Cash,0.2,2025-07
+407,2025-01-16,Aisha Khan,Pen Set,Office Supplies,South,3,325.66,94.88,Cash,0.2,2025-01
+408,2025-05-04,Kabir Das,Table Lamp,Furniture,South,5,30702.57,6380.82,Debit Card,0.05,2025-05
+409,2025-12-19,Ananya Iyer,Table Lamp,Furniture,South,3,25236.78,7285.67,Debit Card,0.2,2025-12
+410,2025-03-16,Kabir Das,Keyboard,Electronics,North,7,72788.66,8256.46,Credit Card,0.1,2025-03
+411,2025-04-05,Nisha Kapoor,USB Hub,Electronics,South,5,37322.26,5935.64,Net Banking,0.0,2025-04
+412,2025-11-06,Aarav Sharma,Toaster,Home Appliances,East,3,10390.85,1765.3,Cash,0.0,2025-11
+413,2025-04-24,Ishita Rao,Desk,Furniture,West,2,30997.49,8390.73,Cash,0.1,2025-04
+414,2025-01-22,Karthik Rao,Toaster,Home Appliances,West,7,57475.58,11181.46,UPI,0.0,2025-01
+415,2025-05-06,Priya Menon,Electric Kettle,Home Appliances,West,7,28939.99,7945.98,Credit Card,0.15,2025-05
+416,2025-08-05,Ananya Iyer,Marker Pack,Office Supplies,South,1,386.96,92.48,Net Banking,0.0,2025-08
+417,2025-12-23,Arjun Kumar,Table Lamp,Furniture,East,7,8169.45,2239.74,Debit Card,0.05,2025-12
+418,2025-12-21,Sanjay Das,Office Chair,Furniture,Central,2,14500.41,3478.83,Credit Card,0.15,2025-12
+419,2025-07-13,Diya Patel,Electric Kettle,Home Appliances,West,3,8111.91,968.16,Debit Card,0.05,2025-07
+420,2025-06-08,Nisha Kapoor,Toaster,Home Appliances,West,3,25927.06,2143.8,Net Banking,0.1,2025-06
+421,2025-01-03,Pooja Nair,Mixer Grinder,Home Appliances,East,4,5873.57,478.38,Net Banking,0.2,2025-01
+422,2025-11-18,Priya Menon,Office Chair,Furniture,East,3,28887.27,7636.73,UPI,0.2,2025-11
+423,2025-01-26,Meera Nair,Monitor,Electronics,West,3,5652.86,1431.35,Net Banking,0.2,2025-01
+424,2025-07-04,Nisha Kapoor,Headphones,Electronics,South,5,16849.81,1588.66,UPI,0.2,2025-07
+425,2025-12-22,Nisha Kapoor,Printer Paper,Office Supplies,Central,7,2807.18,834.24,Debit Card,0.2,2025-12
+426,2025-08-07,Meera Nair,Printer Paper,Office Supplies,Central,6,2102.35,395.98,Credit Card,0.15,2025-08
+427,2025-12-29,Sneha Gupta,Pen Set,Office Supplies,West,1,611.31,156.44,UPI,0.05,2025-12
+428,2025-06-20,Pooja Nair,Marker Pack,Office Supplies,East,4,888.67,129.8,UPI,0.1,2025-06
+429,2025-02-28,Nisha Kapoor,Printer Paper,Office Supplies,West,7,330.25,87.0,UPI,0.1,2025-02
+430,2025-11-27,Diya Patel,Table Lamp,Furniture,Central,3,41165.68,11695.74,Debit Card,0.15,2025-11
+431,2025-10-17,Rohan Singh,Marker Pack,Office Supplies,East,1,581.08,54.95,UPI,0.1,2025-10
+432,2025-06-23,Aditya Joshi,Ceiling Fan,Home Appliances,North,3,35271.96,8294.5,Debit Card,0.1,2025-06
+433,2025-07-31,Diya Patel,Monitor,Electronics,South,4,18138.2,1898.9,UPI,0.05,2025-07
+434,2025-08-16,Ananya Iyer,Monitor,Electronics,Central,3,7256.07,809.23,Credit Card,0.1,2025-08
+435,2025-04-16,Aditya Joshi,Monitor,Electronics,West,7,48760.82,13253.8,UPI,0.2,2025-04
+436,2025-02-22,Karthik Rao,Notebook,Office Supplies,North,5,737.71,110.81,Debit Card,0.2,2025-02
+437,2025-03-18,Vikram Reddy,Bookshelf,Furniture,South,2,20726.38,4163.11,Debit Card,0.1,2025-03
+438,2025-10-21,Diya Patel,Desk,Furniture,North,2,32293.16,5927.79,Cash,0.0,2025-10
+439,2025-01-28,Priya Menon,Monitor,Electronics,East,7,15221.91,3281.68,Credit Card,0.15,2025-01
+440,2025-12-10,Karthik Rao,Monitor,Electronics,West,3,4235.05,976.54,Credit Card,0.1,2025-12
+441,2025-04-25,Aarav Sharma,Filing Cabinet,Furniture,North,5,33946.75,6100.99,Cash,0.1,2025-04
+442,2025-02-27,Ananya Iyer,Stapler,Office Supplies,East,8,1909.98,196.05,Net Banking,0.2,2025-02
+443,2025-11-29,Aditya Joshi,Keyboard,Electronics,South,8,34743.85,5713.27,Net Banking,0.15,2025-11
+444,2025-08-09,Ananya Iyer,Ceiling Fan,Home Appliances,Central,6,8706.67,2299.3,Net Banking,0.2,2025-08
+445,2025-08-26,Aisha Khan,Marker Pack,Office Supplies,West,2,1532.06,353.62,Debit Card,0.0,2025-08
+446,2025-09-11,Rohan Singh,Headphones,Electronics,West,4,39583.55,9759.61,Net Banking,0.0,2025-09
+447,2025-05-30,Sneha Gupta,Ceiling Fan,Home Appliances,East,8,63755.66,17983.58,UPI,0.1,2025-05
+448,2025-10-26,Pooja Nair,USB Hub,Electronics,East,7,71734.76,5752.09,UPI,0.0,2025-10
+449,2025-05-25,Kabir Das,Wireless Mouse,Electronics,South,7,51024.53,8967.14,Cash,0.15,2025-05
+450,2025-03-13,Arjun Kumar,Filing Cabinet,Furniture,North,7,46529.73,5096.91,Credit Card,0.05,2025-03
+451,2025-09-07,Aisha Khan,Mixer Grinder,Home Appliances,South,2,21565.17,6138.92,Cash,0.2,2025-09
+452,2025-09-18,Ishita Rao,Ceiling Fan,Home Appliances,Central,8,5482.49,1459.97,Debit Card,0.15,2025-09
+453,2025-07-30,Sanjay Das,Notebook,Office Supplies,East,1,117.14,13.03,Cash,0.0,2025-07
+454,2025-09-22,Priya Menon,USB Hub,Electronics,Central,2,5312.26,1357.72,UPI,0.2,2025-09
+455,2025-06-25,Diya Patel,Monitor,Electronics,Central,8,46048.51,6613.76,Debit Card,0.1,2025-06
+456,2025-10-16,Nisha Kapoor,Notebook,Office Supplies,North,8,3426.34,294.68,Credit Card,0.2,2025-10
+457,2025-09-16,Varun Kumar,Keyboard,Electronics,South,5,10120.98,2154.16,Cash,0.0,2025-09
+458,2025-07-09,Aisha Khan,Bookshelf,Furniture,South,4,58196.79,17040.95,Cash,0.0,2025-07
+459,2025-07-31,Ananya Iyer,Mixer Grinder,Home Appliances,North,8,101905.7,22551.47,Credit Card,0.0,2025-07
+460,2025-08-26,Rohan Singh,Vacuum Cleaner,Home Appliances,Central,5,17175.76,3167.38,Cash,0.15,2025-08
+461,2025-01-07,Sneha Gupta,Stapler,Office Supplies,Central,7,3112.56,685.49,Debit Card,0.2,2025-01
+462,2025-06-21,Varun Kumar,Printer Paper,Office Supplies,South,2,731.6,176.72,Net Banking,0.05,2025-06
+463,2025-06-22,Kavya Shah,Bookshelf,Furniture,South,1,15105.06,3486.4,Debit Card,0.0,2025-06
+464,2025-05-09,Ananya Iyer,Office Chair,Furniture,North,1,1689.45,488.43,UPI,0.05,2025-05
+465,2025-11-06,Vikram Reddy,Table Lamp,Furniture,West,3,38295.73,8445.42,Debit Card,0.0,2025-11
+466,2025-05-12,Arjun Kumar,Office Chair,Furniture,West,5,33228.64,3959.01,Credit Card,0.1,2025-05
+467,2025-11-09,Vikram Reddy,Mixer Grinder,Home Appliances,North,8,75837.74,21293.27,UPI,0.0,2025-11
+468,2025-02-07,Rahul Verma,USB Hub,Electronics,East,5,47191.14,13460.64,Credit Card,0.0,2025-02
+469,2025-12-25,Aarav Sharma,Stapler,Office Supplies,West,1,407.82,81.09,Cash,0.0,2025-12
+470,2025-03-04,Aditya Joshi,Printer Paper,Office Supplies,North,5,3073.18,822.8,Cash,0.2,2025-03
+471,2025-05-29,Kavya Shah,Desk,Furniture,West,1,12164.63,2660.84,UPI,0.0,2025-05
+472,2025-11-20,Pooja Nair,Mixer Grinder,Home Appliances,East,3,10481.36,983.76,Cash,0.15,2025-11
+473,2025-10-01,Sanjay Das,Electric Kettle,Home Appliances,West,1,6173.82,1590.15,Net Banking,0.05,2025-10
+474,2025-03-18,Rohan Singh,Office Chair,Furniture,North,1,7367.19,663.61,Credit Card,0.2,2025-03
+475,2025-11-20,Aisha Khan,Keyboard,Electronics,Central,2,11492.25,1208.06,Credit Card,0.0,2025-11
+476,2025-02-02,Aditya Joshi,Table Lamp,Furniture,South,6,84929.83,16994.01,UPI,0.2,2025-02
+477,2025-10-31,Ishita Rao,Bookshelf,Furniture,Central,2,5166.84,600.91,UPI,0.2,2025-10
+478,2025-03-10,Varun Kumar,USB Hub,Electronics,East,7,62796.67,17818.56,Cash,0.05,2025-03
+479,2025-12-22,Diya Patel,Mixer Grinder,Home Appliances,Central,4,15661.05,3356.45,Credit Card,0.05,2025-12
+480,2025-09-13,Pooja Nair,Keyboard,Electronics,Central,6,31896.23,6894.77,Credit Card,0.0,2025-09
+481,2025-08-26,Meera Nair,Bookshelf,Furniture,North,1,12326.48,2335.29,UPI,0.15,2025-08
+482,2025-11-27,Diya Patel,Printer Paper,Office Supplies,Central,4,2599.87,267.72,Credit Card,0.0,2025-11
+483,2025-03-22,Aditya Joshi,Monitor,Electronics,South,2,2235.3,276.56,UPI,0.15,2025-03
+484,2025-06-16,Diya Patel,Office Chair,Furniture,West,4,53590.95,11185.52,Credit Card,0.15,2025-06
+485,2025-04-21,Rohan Singh,Mixer Grinder,Home Appliances,North,7,36715.39,4570.57,Net Banking,0.1,2025-04
+486,2025-01-31,Aisha Khan,Pen Set,Office Supplies,South,2,291.28,61.98,Net Banking,0.1,2025-01
+487,2025-10-11,Sneha Gupta,Office Chair,Furniture,South,7,54826.1,7753.38,Credit Card,0.15,2025-10
+488,2025-06-17,Diya Patel,Ceiling Fan,Home Appliances,North,4,35615.68,6122.68,Cash,0.0,2025-06
+489,2025-09-16,Aarav Sharma,Monitor,Electronics,West,7,39977.12,3928.96,Credit Card,0.05,2025-09
+490,2025-03-09,Varun Kumar,Printer Paper,Office Supplies,North,4,1358.07,364.97,Cash,0.15,2025-03
+491,2025-08-26,Aditya Joshi,Table Lamp,Furniture,Central,3,21513.7,3542.73,UPI,0.0,2025-08
+492,2025-06-01,Kavya Shah,Toaster,Home Appliances,North,4,44885.52,8673.77,UPI,0.0,2025-06
+493,2025-07-16,Aditya Joshi,Stapler,Office Supplies,South,1,437.26,48.3,Net Banking,0.05,2025-07
+494,2025-02-28,Vikram Reddy,Ceiling Fan,Home Appliances,North,4,43329.42,9950.6,UPI,0.2,2025-02
+495,2025-07-10,Karthik Rao,Stapler,Office Supplies,Central,8,2508.97,697.19,Debit Card,0.2,2025-07
+496,2025-12-11,Vikram Reddy,Wireless Mouse,Electronics,North,8,12032.41,1252.1,Credit Card,0.0,2025-12
+497,2025-09-12,Aarav Sharma,Desk,Furniture,East,1,15729.01,2712.13,Credit Card,0.1,2025-09
+498,2025-02-02,Sanjay Das,Wireless Mouse,Electronics,Central,6,25125.38,5690.6,Cash,0.2,2025-02
+499,2025-08-23,Diya Patel,Marker Pack,Office Supplies,South,3,1721.89,505.48,Debit Card,0.1,2025-08
+500,2025-05-26,Ananya Iyer,Mixer Grinder,Home Appliances,North,3,36201.96,4180.46,Debit Card,0.05,2025-05
+501,2025-10-22,Karthik Rao,Table Lamp,Furniture,Central,5,19479.02,2192.32,Credit Card,0.1,2025-10
+502,2025-10-01,Pooja Nair,Notebook,Office Supplies,Central,1,127.75,14.61,Debit Card,0.1,2025-10
+503,2025-11-28,Karthik Rao,Stapler,Office Supplies,East,5,3181.72,764.5,UPI,0.2,2025-11
+504,2025-09-03,Aisha Khan,Wireless Mouse,Electronics,South,2,8085.89,1227.44,Net Banking,0.0,2025-09
+505,2025-09-27,Rahul Verma,Bookshelf,Furniture,South,4,40242.77,11858.93,Cash,0.0,2025-09
+506,2025-06-12,Priya Menon,Keyboard,Electronics,West,7,13868.68,2161.88,Net Banking,0.1,2025-06
+507,2025-02-14,Sneha Gupta,Table Lamp,Furniture,South,7,34298.81,8241.77,Net Banking,0.15,2025-02
+508,2025-11-03,Arjun Kumar,Wireless Mouse,Electronics,North,4,12758.9,3143.09,Cash,0.2,2025-11
+509,2025-11-24,Priya Menon,Stapler,Office Supplies,Central,3,1742.88,458.56,Cash,0.05,2025-11
+510,2025-01-22,Nisha Kapoor,Marker Pack,Office Supplies,North,5,963.68,132.78,Debit Card,0.05,2025-01
+511,2025-08-02,Varun Kumar,Table Lamp,Furniture,West,4,44650.1,10895.72,Net Banking,0.2,2025-08
+512,2025-08-12,Aditya Joshi,Stapler,Office Supplies,West,2,69.62,6.47,Credit Card,0.2,2025-08
+513,2025-07-02,Arjun Kumar,Office Chair,Furniture,Central,5,52845.53,10384.92,Credit Card,0.1,2025-07
+514,2025-11-18,Kavya Shah,Office Chair,Furniture,North,3,42676.26,5962.77,Net Banking,0.1,2025-11
+515,2025-10-24,Rohan Singh,Pen Set,Office Supplies,Central,1,598.2,61.33,Credit Card,0.05,2025-10
+516,2025-04-07,Kavya Shah,Monitor,Electronics,South,8,79447.38,11801.6,Cash,0.1,2025-04
+517,2025-11-02,Priya Menon,Pen Set,Office Supplies,South,5,955.78,221.14,Credit Card,0.05,2025-11
+518,2025-03-08,Sanjay Das,Monitor,Electronics,Central,2,2787.91,243.15,UPI,0.0,2025-03
+519,2025-08-29,Kabir Das,Keyboard,Electronics,South,1,1009.47,126.37,Debit Card,0.2,2025-08
+520,2025-01-15,Varun Kumar,Wireless Mouse,Electronics,North,5,45644.42,6079.88,UPI,0.2,2025-01
+521,2025-10-24,Ananya Iyer,USB Hub,Electronics,South,4,34927.34,10275.19,Net Banking,0.0,2025-10
+522,2025-12-29,Sanjay Das,Toaster,Home Appliances,South,3,14723.6,2551.6,Cash,0.15,2025-12
+523,2025-02-27,Arjun Kumar,Notebook,Office Supplies,East,8,3948.49,943.18,Cash,0.2,2025-02
+524,2025-03-01,Sneha Gupta,Toaster,Home Appliances,South,8,45110.84,7650.89,UPI,0.2,2025-03
+525,2025-09-01,Rahul Verma,Pen Set,Office Supplies,West,1,110.98,11.79,Net Banking,0.0,2025-09
+526,2025-02-22,Sneha Gupta,Office Chair,Furniture,West,6,39746.79,5216.02,Debit Card,0.0,2025-02
+527,2025-10-25,Karthik Rao,Stapler,Office Supplies,North,6,1843.68,207.27,UPI,0.1,2025-10
+528,2025-05-09,Aarav Sharma,Vacuum Cleaner,Home Appliances,South,4,5823.16,1104.01,Cash,0.0,2025-05
+529,2025-11-06,Kabir Das,Pen Set,Office Supplies,East,5,377.9,96.14,Cash,0.15,2025-11
+530,2025-09-09,Ananya Iyer,Marker Pack,Office Supplies,West,6,222.39,60.85,Cash,0.15,2025-09
+531,2025-06-11,Rohan Singh,Vacuum Cleaner,Home Appliances,East,8,90023.28,16935.68,Cash,0.05,2025-06
+532,2025-09-07,Rahul Verma,USB Hub,Electronics,East,8,61490.87,11773.7,Cash,0.05,2025-09
+533,2025-10-30,Kavya Shah,Ceiling Fan,Home Appliances,Central,6,52118.67,13765.87,UPI,0.05,2025-10
+534,2025-11-17,Priya Menon,Stapler,Office Supplies,Central,2,659.65,88.71,UPI,0.05,2025-11
+535,2025-12-19,Sneha Gupta,Keyboard,Electronics,East,2,7449.97,1527.03,UPI,0.15,2025-12
+536,2025-12-23,Kabir Das,Ceiling Fan,Home Appliances,East,1,7554.2,770.62,Cash,0.15,2025-12
+537,2025-09-15,Pooja Nair,Pen Set,Office Supplies,South,5,2063.26,546.52,Debit Card,0.0,2025-09
+538,2025-05-16,Aditya Joshi,Keyboard,Electronics,East,7,54616.43,5507.6,UPI,0.2,2025-05
+539,2025-10-18,Pooja Nair,Vacuum Cleaner,Home Appliances,East,4,28498.84,4994.15,Credit Card,0.1,2025-10
+540,2025-08-01,Varun Kumar,Toaster,Home Appliances,West,8,61940.28,16711.25,Credit Card,0.2,2025-08
+541,2025-12-05,Rohan Singh,Toaster,Home Appliances,East,7,21237.14,2389.25,Cash,0.15,2025-12
+542,2025-07-30,Ishita Rao,Notebook,Office Supplies,North,4,803.28,105.99,Credit Card,0.2,2025-07
+543,2025-04-09,Vikram Reddy,Wireless Mouse,Electronics,South,5,29189.18,3632.24,UPI,0.0,2025-04
+544,2025-05-13,Arjun Kumar,Marker Pack,Office Supplies,East,3,1758.91,473.34,Net Banking,0.0,2025-05
+545,2025-06-02,Varun Kumar,Monitor,Electronics,Central,6,46878.1,6184.58,UPI,0.05,2025-06
+546,2025-09-25,Ishita Rao,Stapler,Office Supplies,West,2,1041.84,252.33,Credit Card,0.2,2025-09
+547,2025-03-15,Ananya Iyer,Wireless Mouse,Electronics,East,4,39624.01,7820.33,Net Banking,0.15,2025-03
+548,2025-08-05,Aisha Khan,Mixer Grinder,Home Appliances,North,5,49203.44,4164.4,UPI,0.1,2025-08
+549,2025-12-20,Ishita Rao,Bookshelf,Furniture,West,7,121001.43,23919.61,Cash,0.0,2025-12
+550,2025-01-05,Aditya Joshi,Toaster,Home Appliances,West,5,17615.5,4958.69,UPI,0.05,2025-01
+551,2025-05-21,Vikram Reddy,Monitor,Electronics,Central,8,71798.66,18765.89,UPI,0.0,2025-05
+552,2025-06-30,Rohan Singh,Ceiling Fan,Home Appliances,North,6,50361.34,12793.0,Cash,0.15,2025-06
+553,2025-04-13,Sneha Gupta,Printer Paper,Office Supplies,East,2,1100.95,293.22,Cash,0.05,2025-04
+554,2025-09-02,Rahul Verma,Bookshelf,Furniture,West,3,38302.07,6161.73,Net Banking,0.15,2025-09
+555,2025-04-25,Aisha Khan,Headphones,Electronics,West,4,41529.12,3777.17,Net Banking,0.05,2025-04
+556,2025-05-14,Nisha Kapoor,Office Chair,Furniture,North,6,53838.55,14105.52,Credit Card,0.15,2025-05
+557,2025-04-15,Priya Menon,Bookshelf,Furniture,South,5,35015.4,10467.7,Cash,0.05,2025-04
+558,2025-04-03,Karthik Rao,Mixer Grinder,Home Appliances,North,1,12307.31,2562.86,UPI,0.1,2025-04
+559,2025-08-29,Pooja Nair,Bookshelf,Furniture,North,7,82337.08,7910.31,UPI,0.1,2025-08
+560,2025-06-20,Sanjay Das,Table Lamp,Furniture,Central,6,101738.02,8259.03,Cash,0.0,2025-06
+561,2025-06-04,Aditya Joshi,Toaster,Home Appliances,West,3,10613.21,1999.79,Credit Card,0.2,2025-06
+562,2025-02-15,Sneha Gupta,Marker Pack,Office Supplies,East,7,403.23,98.6,Debit Card,0.1,2025-02
+563,2025-11-10,Karthik Rao,Marker Pack,Office Supplies,North,6,3405.12,688.68,Credit Card,0.05,2025-11
+564,2025-03-18,Kavya Shah,Wireless Mouse,Electronics,Central,3,2326.66,207.01,Cash,0.15,2025-03
+565,2025-08-23,Vikram Reddy,Electric Kettle,Home Appliances,Central,3,9357.59,2292.48,Net Banking,0.05,2025-08
+566,2025-04-19,Ananya Iyer,USB Hub,Electronics,West,3,14279.81,1223.95,Debit Card,0.1,2025-04
+567,2025-10-30,Aarav Sharma,Keyboard,Electronics,East,3,2246.55,473.4,UPI,0.1,2025-10
+568,2025-12-02,Pooja Nair,Toaster,Home Appliances,Central,3,15964.03,3889.41,Cash,0.0,2025-12
+569,2025-02-17,Rahul Verma,Toaster,Home Appliances,East,3,2830.97,327.96,Credit Card,0.05,2025-02
+570,2025-03-03,Kavya Shah,Stapler,Office Supplies,Central,7,4573.02,1035.4,Credit Card,0.1,2025-03
+571,2025-09-08,Sneha Gupta,Vacuum Cleaner,Home Appliances,West,8,48544.34,10439.5,UPI,0.1,2025-09
+572,2025-01-21,Karthik Rao,Stapler,Office Supplies,West,4,2389.17,235.27,UPI,0.2,2025-01
+573,2025-09-02,Arjun Kumar,Pen Set,Office Supplies,North,3,531.51,48.1,Net Banking,0.2,2025-09
+574,2025-02-25,Sanjay Das,Vacuum Cleaner,Home Appliances,North,2,9252.87,906.68,UPI,0.2,2025-02
+575,2025-12-05,Karthik Rao,Mixer Grinder,Home Appliances,West,3,29086.06,6084.39,Net Banking,0.1,2025-12
+576,2025-05-16,Aarav Sharma,Pen Set,Office Supplies,North,4,1980.48,347.45,Cash,0.0,2025-05
+577,2025-03-01,Aisha Khan,Wireless Mouse,Electronics,East,8,39384.75,5774.43,Cash,0.15,2025-03
+578,2025-06-04,Rohan Singh,Wireless Mouse,Electronics,South,3,1978.72,249.38,Cash,0.0,2025-06
+579,2025-11-17,Karthik Rao,Office Chair,Furniture,West,5,15905.14,3857.5,Cash,0.05,2025-11
+580,2025-01-11,Sneha Gupta,Ceiling Fan,Home Appliances,West,4,5712.75,586.05,Cash,0.0,2025-01
+581,2025-10-24,Diya Patel,Notebook,Office Supplies,Central,8,3998.08,523.83,UPI,0.15,2025-10
+582,2025-08-05,Kavya Shah,Marker Pack,Office Supplies,West,2,1143.42,327.67,Cash,0.2,2025-08
+583,2025-01-11,Karthik Rao,Bookshelf,Furniture,South,4,30007.82,8485.67,Debit Card,0.1,2025-01
+584,2025-12-31,Arjun Kumar,Vacuum Cleaner,Home Appliances,West,6,51798.67,12014.88,Credit Card,0.1,2025-12
+585,2025-03-30,Aarav Sharma,Desk,Furniture,East,8,60457.48,12242.8,Debit Card,0.05,2025-03
+586,2025-07-02,Vikram Reddy,Desk,Furniture,East,1,5287.23,683.64,Debit Card,0.2,2025-07
+587,2025-01-24,Aisha Khan,Pen Set,Office Supplies,Central,2,734.25,216.18,UPI,0.0,2025-01
+588,2025-10-15,Sanjay Das,USB Hub,Electronics,West,2,4357.85,1027.56,UPI,0.1,2025-10
+589,2025-03-20,Nisha Kapoor,Printer Paper,Office Supplies,East,3,2329.86,312.13,Debit Card,0.0,2025-03
+590,2025-09-16,Sanjay Das,Office Chair,Furniture,West,5,65470.86,16086.54,Credit Card,0.05,2025-09
+591,2025-03-12,Aarav Sharma,Vacuum Cleaner,Home Appliances,Central,7,73188.08,12981.17,UPI,0.0,2025-03
+592,2025-02-13,Diya Patel,Printer Paper,Office Supplies,Central,7,514.24,143.24,Debit Card,0.05,2025-02
+593,2025-08-03,Rohan Singh,Ceiling Fan,Home Appliances,West,5,50104.6,10736.83,Cash,0.2,2025-08
+594,2025-11-26,Arjun Kumar,Filing Cabinet,Furniture,North,8,122116.87,33437.36,Net Banking,0.05,2025-11
+595,2025-06-21,Pooja Nair,Mixer Grinder,Home Appliances,Central,5,26467.65,2253.79,Debit Card,0.05,2025-06
+596,2025-05-04,Ananya Iyer,Stapler,Office Supplies,West,2,460.02,41.63,Debit Card,0.0,2025-05
+597,2025-10-21,Ishita Rao,Monitor,Electronics,East,6,56658.87,15059.31,Debit Card,0.2,2025-10
+598,2025-05-26,Sneha Gupta,Table Lamp,Furniture,West,4,32922.11,3343.48,UPI,0.15,2025-05
+599,2025-02-17,Rahul Verma,Monitor,Electronics,East,3,14344.58,2911.56,Net Banking,0.2,2025-02
+600,2025-09-13,Rohan Singh,Vacuum Cleaner,Home Appliances,Central,8,53942.62,12754.9,Net Banking,0.15,2025-09
+601,2025-03-02,Sneha Gupta,Table Lamp,Furniture,North,8,27981.14,5941.85,UPI,0.0,2025-03
+602,2025-07-09,Rohan Singh,Notebook,Office Supplies,Central,3,955.0,242.63,Cash,0.0,2025-07
+603,2025-01-25,Sneha Gupta,Printer Paper,Office Supplies,West,4,126.42,34.32,Net Banking,0.0,2025-01
+604,2025-06-08,Karthik Rao,Toaster,Home Appliances,West,7,64937.06,14287.53,Credit Card,0.2,2025-06
+605,2025-06-16,Arjun Kumar,USB Hub,Electronics,South,7,29471.57,7129.2,UPI,0.15,2025-06
+606,2025-10-20,Sanjay Das,Marker Pack,Office Supplies,South,2,1530.96,444.9,Cash,0.0,2025-10
+607,2025-09-15,Pooja Nair,Headphones,Electronics,Central,3,27761.6,4934.08,Debit Card,0.2,2025-09
+608,2025-07-25,Ananya Iyer,Monitor,Electronics,North,1,3748.07,511.91,Net Banking,0.15,2025-07
+609,2025-03-28,Aditya Joshi,Pen Set,Office Supplies,South,3,758.76,70.54,UPI,0.05,2025-03
+610,2025-01-30,Ishita Rao,Stapler,Office Supplies,Central,2,559.3,51.13,Net Banking,0.0,2025-01
+611,2025-05-02,Sneha Gupta,Ceiling Fan,Home Appliances,South,7,60267.42,11240.94,UPI,0.0,2025-05
+612,2025-05-18,Rohan Singh,Wireless Mouse,Electronics,East,3,11408.68,2877.66,Net Banking,0.05,2025-05
+613,2025-03-28,Meera Nair,Filing Cabinet,Furniture,North,7,57952.26,8323.97,UPI,0.2,2025-03
+614,2025-09-04,Priya Menon,Marker Pack,Office Supplies,North,5,1202.37,318.57,Credit Card,0.2,2025-09
+615,2025-10-01,Kabir Das,Keyboard,Electronics,Central,2,9082.81,2481.62,Net Banking,0.1,2025-10
+616,2025-06-12,Rohan Singh,Printer Paper,Office Supplies,North,8,1777.03,270.57,Net Banking,0.2,2025-06
+617,2025-09-01,Arjun Kumar,Headphones,Electronics,Central,3,12603.3,1233.27,UPI,0.2,2025-09
+618,2025-12-10,Kavya Shah,Electric Kettle,Home Appliances,South,6,37383.24,4016.76,Cash,0.0,2025-12
+619,2025-01-05,Ishita Rao,Office Chair,Furniture,South,5,58491.91,15082.21,Cash,0.1,2025-01
+620,2025-07-05,Vikram Reddy,Keyboard,Electronics,Central,8,74132.49,7740.04,Net Banking,0.15,2025-07
+621,2025-09-10,Arjun Kumar,Filing Cabinet,Furniture,South,4,42120.64,8819.9,Debit Card,0.0,2025-09
+622,2025-10-19,Pooja Nair,Filing Cabinet,Furniture,West,5,49844.94,10725.66,UPI,0.2,2025-10
+623,2025-08-07,Diya Patel,Keyboard,Electronics,South,7,60749.07,9690.92,UPI,0.15,2025-08
+624,2025-05-23,Ishita Rao,Ceiling Fan,Home Appliances,West,8,106283.26,31657.34,UPI,0.0,2025-05
+625,2025-05-08,Aditya Joshi,Desk,Furniture,East,6,69402.65,14599.32,Credit Card,0.0,2025-05
+626,2025-02-25,Aisha Khan,Mixer Grinder,Home Appliances,West,6,24512.61,6144.45,UPI,0.0,2025-02
+627,2025-11-17,Diya Patel,Ceiling Fan,Home Appliances,West,2,10359.79,2612.55,UPI,0.0,2025-11
+628,2025-06-04,Sneha Gupta,Electric Kettle,Home Appliances,South,2,12309.63,2656.5,Net Banking,0.0,2025-06
+629,2025-12-04,Aditya Joshi,Monitor,Electronics,Central,7,40868.83,7352.18,Credit Card,0.0,2025-12
+630,2025-02-25,Sneha Gupta,Headphones,Electronics,West,2,11709.11,1596.92,Net Banking,0.2,2025-02
+631,2025-08-16,Pooja Nair,Desk,Furniture,South,3,4969.22,737.74,Credit Card,0.1,2025-08
+632,2025-08-29,Sanjay Das,Marker Pack,Office Supplies,Central,6,2443.1,226.26,UPI,0.05,2025-08
+633,2025-08-05,Karthik Rao,Pen Set,Office Supplies,Central,4,281.08,65.45,Debit Card,0.15,2025-08
+634,2025-10-24,Aarav Sharma,Marker Pack,Office Supplies,South,5,1899.06,359.12,Credit Card,0.0,2025-10
+635,2025-08-27,Aarav Sharma,Desk,Furniture,East,8,130602.33,21950.17,UPI,0.05,2025-08
+636,2025-02-07,Aarav Sharma,Notebook,Office Supplies,South,2,929.03,83.3,Credit Card,0.1,2025-02
+637,2025-05-26,Vikram Reddy,Desk,Furniture,North,5,33224.3,3944.95,UPI,0.0,2025-05
+638,2025-12-13,Sanjay Das,Table Lamp,Furniture,Central,2,7948.95,1791.69,Cash,0.1,2025-12
+639,2025-12-31,Sneha Gupta,Headphones,Electronics,South,3,28758.56,4312.33,UPI,0.1,2025-12
+640,2025-11-12,Varun Kumar,Filing Cabinet,Furniture,West,5,30571.5,8172.7,Credit Card,0.05,2025-11
+641,2025-02-11,Karthik Rao,Ceiling Fan,Home Appliances,South,2,20594.25,3906.51,Debit Card,0.1,2025-02
+642,2025-12-31,Kabir Das,Marker Pack,Office Supplies,South,8,1514.36,337.61,Credit Card,0.2,2025-12
+643,2025-08-20,Arjun Kumar,Table Lamp,Furniture,South,4,57908.85,7875.4,UPI,0.1,2025-08
+644,2025-06-01,Sneha Gupta,Ceiling Fan,Home Appliances,East,6,28101.76,5138.72,Cash,0.15,2025-06
+645,2025-06-12,Sanjay Das,Stapler,Office Supplies,Central,1,526.92,76.29,Net Banking,0.0,2025-06
+646,2025-11-26,Vikram Reddy,Keyboard,Electronics,East,4,6200.48,1416.96,Debit Card,0.05,2025-11
+647,2025-04-08,Varun Kumar,Filing Cabinet,Furniture,North,5,25291.56,7285.97,Cash,0.15,2025-04
+648,2025-12-01,Karthik Rao,Table Lamp,Furniture,East,4,43792.5,10802.59,UPI,0.2,2025-12
+649,2025-06-10,Priya Menon,Table Lamp,Furniture,North,7,47821.3,13018.16,Cash,0.2,2025-06
+650,2025-12-04,Varun Kumar,Printer Paper,Office Supplies,North,4,1089.9,159.04,Net Banking,0.2,2025-12
+651,2025-01-17,Kabir Das,Desk,Furniture,West,6,74181.06,21930.73,UPI,0.15,2025-01
+652,2025-10-01,Pooja Nair,Mixer Grinder,Home Appliances,South,8,107958.69,12708.16,UPI,0.0,2025-10
+653,2025-12-19,Arjun Kumar,Electric Kettle,Home Appliances,West,3,9839.5,2214.92,UPI,0.1,2025-12
+654,2025-07-08,Arjun Kumar,Wireless Mouse,Electronics,West,6,49855.85,8577.74,Credit Card,0.2,2025-07
+655,2025-03-08,Sanjay Das,Bookshelf,Furniture,West,7,77076.93,16128.21,Debit Card,0.1,2025-03
+656,2025-04-14,Karthik Rao,Wireless Mouse,Electronics,West,8,7908.19,2162.36,Net Banking,0.2,2025-04
+657,2025-01-21,Meera Nair,Keyboard,Electronics,Central,8,34108.73,5843.22,Cash,0.05,2025-01
+658,2025-08-23,Pooja Nair,Mixer Grinder,Home Appliances,East,2,23667.69,6488.79,UPI,0.1,2025-08
+659,2025-12-24,Aditya Joshi,Table Lamp,Furniture,West,7,72160.0,13780.17,Cash,0.0,2025-12
+660,2025-03-26,Rahul Verma,Pen Set,Office Supplies,South,1,480.04,74.7,Cash,0.15,2025-03
+661,2025-01-20,Pooja Nair,Keyboard,Electronics,South,2,14712.9,1397.9,Cash,0.15,2025-01
+662,2025-03-13,Meera Nair,Toaster,Home Appliances,North,3,11775.05,2862.73,UPI,0.2,2025-03
+663,2025-12-13,Diya Patel,Pen Set,Office Supplies,Central,8,429.57,76.14,UPI,0.05,2025-12
+664,2025-07-19,Ishita Rao,Stapler,Office Supplies,South,1,304.56,49.47,UPI,0.05,2025-07
+665,2025-01-09,Meera Nair,Electric Kettle,Home Appliances,South,1,3854.12,984.05,UPI,0.0,2025-01
+666,2025-08-01,Kabir Das,Keyboard,Electronics,North,6,35514.47,3785.02,Debit Card,0.15,2025-08
+667,2025-06-15,Kavya Shah,Office Chair,Furniture,North,7,6338.3,1413.36,UPI,0.1,2025-06
+668,2025-04-22,Ananya Iyer,Toaster,Home Appliances,Central,8,95133.42,11199.2,Debit Card,0.2,2025-04
+669,2025-11-20,Aarav Sharma,Mixer Grinder,Home Appliances,Central,6,74897.11,7104.21,Net Banking,0.15,2025-11
+670,2025-08-18,Sneha Gupta,Ceiling Fan,Home Appliances,South,4,4013.41,593.77,Net Banking,0.0,2025-08
+671,2025-02-10,Aisha Khan,Wireless Mouse,Electronics,West,6,35541.52,10063.58,Debit Card,0.05,2025-02
+672,2025-03-10,Aditya Joshi,Printer Paper,Office Supplies,East,1,529.0,68.97,Credit Card,0.0,2025-03
+673,2025-04-16,Nisha Kapoor,Wireless Mouse,Electronics,North,4,29970.91,2823.73,Credit Card,0.0,2025-04
+674,2025-01-27,Sneha Gupta,Desk,Furniture,West,3,31330.75,6004.02,Debit Card,0.05,2025-01
+675,2025-03-26,Nisha Kapoor,Desk,Furniture,North,7,33797.12,4725.15,Debit Card,0.05,2025-03
+676,2025-07-23,Rahul Verma,Mixer Grinder,Home Appliances,West,8,78693.95,6638.5,UPI,0.15,2025-07
+677,2025-06-03,Aditya Joshi,Filing Cabinet,Furniture,South,3,21059.52,3912.56,Cash,0.2,2025-06
+678,2025-04-11,Kavya Shah,Desk,Furniture,West,1,8000.23,2294.97,Cash,0.15,2025-04
+679,2025-06-07,Kavya Shah,Monitor,Electronics,Central,1,10126.42,2942.35,Cash,0.15,2025-06
+680,2025-11-22,Aarav Sharma,Notebook,Office Supplies,South,7,1364.65,298.6,Debit Card,0.1,2025-11
+681,2025-11-06,Rahul Verma,Mixer Grinder,Home Appliances,West,5,15042.06,3754.71,Net Banking,0.0,2025-11
+682,2025-02-11,Sneha Gupta,Table Lamp,Furniture,North,3,13130.94,2743.55,UPI,0.15,2025-02
+683,2025-11-22,Aarav Sharma,Pen Set,Office Supplies,North,5,1598.08,414.87,UPI,0.05,2025-11
+684,2025-12-23,Meera Nair,Ceiling Fan,Home Appliances,Central,7,40282.47,4977.48,UPI,0.05,2025-12
+685,2025-08-19,Aisha Khan,Desk,Furniture,North,4,13406.01,2372.34,Credit Card,0.15,2025-08
+686,2025-02-10,Ananya Iyer,Notebook,Office Supplies,North,7,314.41,71.69,UPI,0.15,2025-02
+687,2025-05-17,Nisha Kapoor,USB Hub,Electronics,East,1,1452.31,414.01,Net Banking,0.1,2025-05
+688,2025-08-08,Kavya Shah,Printer Paper,Office Supplies,East,6,3848.27,824.98,UPI,0.15,2025-08
+689,2025-01-02,Aisha Khan,Vacuum Cleaner,Home Appliances,West,3,40755.53,6563.86,Net Banking,0.05,2025-01
+690,2025-07-31,Ishita Rao,Office Chair,Furniture,Central,6,37775.9,8656.14,Cash,0.1,2025-07
+691,2025-07-24,Priya Menon,Keyboard,Electronics,Central,7,79096.32,19105.01,Credit Card,0.0,2025-07
+692,2025-12-31,Karthik Rao,Filing Cabinet,Furniture,South,1,11604.26,3448.65,Cash,0.2,2025-12
+693,2025-03-01,Aarav Sharma,Ceiling Fan,Home Appliances,South,4,42834.79,7525.07,Debit Card,0.0,2025-03
+694,2025-07-16,Nisha Kapoor,Pen Set,Office Supplies,North,5,2185.45,479.45,Debit Card,0.2,2025-07
+695,2025-04-25,Sneha Gupta,Keyboard,Electronics,South,7,61414.76,17968.4,Credit Card,0.2,2025-04
+696,2025-05-13,Rohan Singh,Keyboard,Electronics,East,2,3561.8,733.82,Cash,0.0,2025-05
+697,2025-10-23,Rohan Singh,Keyboard,Electronics,Central,1,6557.12,1675.04,Net Banking,0.1,2025-10
+698,2025-10-30,Nisha Kapoor,Office Chair,Furniture,West,7,97401.95,25732.39,Credit Card,0.1,2025-10
+699,2025-11-04,Kabir Das,Pen Set,Office Supplies,West,1,634.05,117.44,Debit Card,0.2,2025-11
+700,2025-12-27,Diya Patel,Electric Kettle,Home Appliances,South,6,80155.62,18763.6,Cash,0.05,2025-12
+701,2025-07-20,Sanjay Das,Pen Set,Office Supplies,East,1,469.18,77.9,Debit Card,0.15,2025-07
+702,2025-12-23,Priya Menon,Filing Cabinet,Furniture,West,7,44539.6,11890.21,Credit Card,0.0,2025-12
+703,2025-10-23,Varun Kumar,Table Lamp,Furniture,North,8,26327.63,4204.25,Credit Card,0.0,2025-10
+704,2025-07-12,Varun Kumar,Mixer Grinder,Home Appliances,West,1,1160.28,258.77,Credit Card,0.2,2025-07
+705,2025-11-18,Rahul Verma,Mixer Grinder,Home Appliances,North,1,8763.77,1959.71,Cash,0.05,2025-11
+706,2025-11-29,Varun Kumar,Toaster,Home Appliances,Central,8,49253.27,6377.59,Net Banking,0.2,2025-11
+707,2025-09-03,Arjun Kumar,Notebook,Office Supplies,Central,3,1627.65,165.82,Credit Card,0.05,2025-09
+708,2025-07-27,Kabir Das,Monitor,Electronics,North,8,9881.71,2428.65,Credit Card,0.0,2025-07
+709,2025-11-03,Vikram Reddy,Office Chair,Furniture,North,8,22164.48,2201.39,UPI,0.05,2025-11
+710,2025-03-05,Priya Menon,Printer Paper,Office Supplies,Central,3,72.16,20.13,Cash,0.2,2025-03
+711,2025-03-13,Kabir Das,Toaster,Home Appliances,South,6,61052.54,8068.83,Debit Card,0.0,2025-03
+712,2025-04-21,Rahul Verma,Filing Cabinet,Furniture,South,4,17827.86,2426.24,Cash,0.2,2025-04
+713,2025-08-22,Kabir Das,Keyboard,Electronics,East,7,71267.45,21307.47,Net Banking,0.1,2025-08
+714,2025-12-03,Ananya Iyer,Table Lamp,Furniture,Central,3,40897.18,3969.29,UPI,0.05,2025-12
+715,2025-12-17,Ananya Iyer,Electric Kettle,Home Appliances,West,6,26262.85,3682.11,Credit Card,0.05,2025-12
+716,2025-07-13,Varun Kumar,Headphones,Electronics,East,3,19663.41,3861.33,Net Banking,0.0,2025-07
+717,2025-05-19,Rahul Verma,Headphones,Electronics,West,3,9976.7,2008.99,Net Banking,0.2,2025-05
+718,2025-03-07,Ishita Rao,Notebook,Office Supplies,Central,3,1260.96,297.15,Cash,0.1,2025-03
+719,2025-12-28,Ishita Rao,Mixer Grinder,Home Appliances,East,8,31581.03,6143.48,UPI,0.15,2025-12
+720,2025-06-06,Priya Menon,Toaster,Home Appliances,Central,2,3262.34,302.19,Cash,0.2,2025-06
+721,2025-01-06,Aisha Khan,Ceiling Fan,Home Appliances,South,3,40198.65,6801.76,UPI,0.0,2025-01
+722,2025-08-06,Meera Nair,Pen Set,Office Supplies,North,1,439.5,122.55,Debit Card,0.2,2025-08
+723,2025-03-10,Ananya Iyer,Notebook,Office Supplies,East,7,5165.0,1358.29,Debit Card,0.05,2025-03
+724,2025-09-05,Diya Patel,Printer Paper,Office Supplies,West,4,1065.88,278.9,Net Banking,0.2,2025-09
+725,2025-09-07,Aarav Sharma,Keyboard,Electronics,North,1,7199.67,1212.82,Cash,0.05,2025-09
+726,2025-09-09,Rahul Verma,Office Chair,Furniture,East,3,44564.79,5781.88,Debit Card,0.1,2025-09
+727,2025-07-06,Aarav Sharma,Mixer Grinder,Home Appliances,East,5,13564.03,3314.51,Credit Card,0.1,2025-07
+728,2025-02-26,Vikram Reddy,Bookshelf,Furniture,North,1,7640.05,2205.24,Cash,0.05,2025-02
+729,2025-09-08,Ananya Iyer,Mixer Grinder,Home Appliances,North,6,56516.78,6155.35,Credit Card,0.15,2025-09
+730,2025-03-21,Sneha Gupta,Marker Pack,Office Supplies,West,1,441.84,107.03,Debit Card,0.2,2025-03
+731,2025-05-25,Ishita Rao,Electric Kettle,Home Appliances,West,7,29871.63,8068.83,Credit Card,0.0,2025-05
+732,2025-08-31,Diya Patel,USB Hub,Electronics,East,3,8009.08,873.83,Credit Card,0.0,2025-08
+733,2025-03-16,Sneha Gupta,Electric Kettle,Home Appliances,West,4,19312.27,2487.24,UPI,0.05,2025-03
+734,2025-09-19,Diya Patel,Electric Kettle,Home Appliances,South,5,51659.45,7767.77,UPI,0.05,2025-09
+735,2025-01-01,Kavya Shah,Keyboard,Electronics,East,4,13612.12,3928.9,Debit Card,0.1,2025-01
+736,2025-02-27,Ishita Rao,Headphones,Electronics,East,3,10341.44,2203.11,Credit Card,0.2,2025-02
+737,2025-10-27,Karthik Rao,Electric Kettle,Home Appliances,North,2,17266.88,2114.23,UPI,0.05,2025-10
+738,2025-10-07,Vikram Reddy,Printer Paper,Office Supplies,Central,8,4445.94,764.73,Debit Card,0.05,2025-10
+739,2025-07-07,Vikram Reddy,Electric Kettle,Home Appliances,South,7,55337.33,6459.29,Debit Card,0.0,2025-07
+740,2025-01-24,Rahul Verma,Wireless Mouse,Electronics,Central,7,36847.15,9033.45,Cash,0.15,2025-01
+741,2025-07-25,Sanjay Das,Pen Set,Office Supplies,East,3,1166.22,210.15,Debit Card,0.2,2025-07
+742,2025-04-23,Vikram Reddy,Printer Paper,Office Supplies,South,2,405.51,116.48,Debit Card,0.05,2025-04
+743,2025-01-27,Pooja Nair,Desk,Furniture,East,2,13552.69,3906.08,Credit Card,0.0,2025-01
+744,2025-07-29,Aarav Sharma,Printer Paper,Office Supplies,Central,1,273.35,32.5,Net Banking,0.1,2025-07
+745,2025-02-24,Ishita Rao,Toaster,Home Appliances,West,4,30660.49,3502.69,Debit Card,0.15,2025-02
+746,2025-03-17,Meera Nair,Electric Kettle,Home Appliances,East,8,23124.74,6649.24,UPI,0.15,2025-03
+747,2025-06-08,Rahul Verma,Desk,Furniture,North,7,23984.37,6715.84,Net Banking,0.15,2025-06
+748,2025-03-12,Arjun Kumar,USB Hub,Electronics,East,2,9691.13,1057.1,Credit Card,0.0,2025-03
+749,2025-11-18,Varun Kumar,Headphones,Electronics,West,2,12800.78,2377.02,Credit Card,0.05,2025-11
+750,2025-06-07,Ananya Iyer,Stapler,Office Supplies,Central,3,707.82,185.08,Debit Card,0.0,2025-06
+751,2025-02-22,Rahul Verma,Mixer Grinder,Home Appliances,North,1,2526.73,327.7,Cash,0.1,2025-02
+752,2025-03-28,Arjun Kumar,Wireless Mouse,Electronics,North,2,20698.86,5860.47,Net Banking,0.1,2025-03
+753,2025-03-19,Priya Menon,Table Lamp,Furniture,East,6,67425.77,14661.52,UPI,0.1,2025-03
+754,2025-05-19,Rohan Singh,Toaster,Home Appliances,East,5,3472.99,872.11,Credit Card,0.05,2025-05
+755,2025-07-19,Meera Nair,Vacuum Cleaner,Home Appliances,West,2,4983.75,1489.39,Debit Card,0.1,2025-07
+756,2025-06-13,Pooja Nair,Vacuum Cleaner,Home Appliances,West,8,41560.99,6828.5,Net Banking,0.05,2025-06
+757,2025-10-01,Ishita Rao,Ceiling Fan,Home Appliances,East,4,34061.8,7993.64,UPI,0.05,2025-10
+758,2025-04-15,Rohan Singh,Keyboard,Electronics,Central,8,87495.62,12672.29,Cash,0.05,2025-04
+759,2025-05-05,Sneha Gupta,Desk,Furniture,East,1,2816.46,656.65,UPI,0.0,2025-05
+760,2025-12-26,Arjun Kumar,USB Hub,Electronics,North,2,11368.66,1107.06,Net Banking,0.05,2025-12
+761,2025-08-02,Karthik Rao,Desk,Furniture,North,8,92938.61,22208.85,Debit Card,0.15,2025-08
+762,2025-02-26,Karthik Rao,Office Chair,Furniture,Central,1,3217.74,738.72,Debit Card,0.15,2025-02
+763,2025-10-20,Rahul Verma,Pen Set,Office Supplies,Central,7,670.26,163.2,UPI,0.05,2025-10
+764,2025-04-23,Kavya Shah,Mixer Grinder,Home Appliances,West,2,16794.37,1952.54,Credit Card,0.15,2025-04
+765,2025-05-19,Arjun Kumar,Headphones,Electronics,South,2,8875.03,1767.42,Net Banking,0.05,2025-05
+766,2025-01-06,Nisha Kapoor,Pen Set,Office Supplies,North,4,759.23,68.23,UPI,0.2,2025-01
+767,2025-06-11,Kavya Shah,Keyboard,Electronics,South,1,10598.61,2600.96,UPI,0.1,2025-06
+768,2025-06-19,Diya Patel,Ceiling Fan,Home Appliances,East,2,20542.44,4293.35,Credit Card,0.15,2025-06
+769,2025-03-19,Meera Nair,Electric Kettle,Home Appliances,Central,2,19845.26,4944.28,Net Banking,0.05,2025-03
+770,2025-11-08,Aisha Khan,Stapler,Office Supplies,Central,3,1757.16,233.01,UPI,0.15,2025-11
+771,2025-03-20,Karthik Rao,Electric Kettle,Home Appliances,East,1,14555.94,2762.15,Credit Card,0.0,2025-03
+772,2025-06-01,Nisha Kapoor,Office Chair,Furniture,East,5,29231.24,3997.3,Cash,0.15,2025-06
+773,2025-11-29,Sanjay Das,Office Chair,Furniture,Central,8,118368.91,20949.18,Debit Card,0.05,2025-11
+774,2025-07-11,Ishita Rao,Monitor,Electronics,Central,8,28180.12,6848.6,UPI,0.0,2025-07
+775,2025-03-21,Kavya Shah,Keyboard,Electronics,West,7,13800.23,3135.59,Cash,0.15,2025-03
+776,2025-11-25,Aditya Joshi,Electric Kettle,Home Appliances,North,2,10839.73,1342.86,Debit Card,0.15,2025-11
+777,2025-06-25,Aditya Joshi,Mixer Grinder,Home Appliances,Central,8,108406.64,23941.35,UPI,0.05,2025-06
+778,2025-11-04,Sneha Gupta,Electric Kettle,Home Appliances,East,6,22346.09,6471.02,Debit Card,0.0,2025-11
+779,2025-11-22,Vikram Reddy,Office Chair,Furniture,South,3,19806.3,3871.16,UPI,0.15,2025-11
+780,2025-02-17,Sneha Gupta,Toaster,Home Appliances,East,5,35623.3,10417.31,Net Banking,0.05,2025-02
+781,2025-07-19,Karthik Rao,USB Hub,Electronics,South,4,5021.28,417.37,Cash,0.1,2025-07
+782,2025-06-12,Varun Kumar,Monitor,Electronics,North,5,30817.78,6765.87,UPI,0.05,2025-06
+783,2025-04-22,Kavya Shah,Table Lamp,Furniture,East,3,10842.14,3145.55,UPI,0.2,2025-04
+784,2025-06-04,Sneha Gupta,Marker Pack,Office Supplies,Central,2,686.02,179.88,Debit Card,0.1,2025-06
+785,2025-02-28,Sneha Gupta,Table Lamp,Furniture,East,7,64936.38,17267.89,Net Banking,0.1,2025-02
+786,2025-02-20,Ananya Iyer,Headphones,Electronics,West,2,12753.1,3621.76,Net Banking,0.2,2025-02
+787,2025-10-25,Kavya Shah,Keyboard,Electronics,West,7,17472.29,5051.61,Cash,0.15,2025-10
+788,2025-11-27,Sneha Gupta,Electric Kettle,Home Appliances,South,6,54643.41,14451.35,UPI,0.1,2025-11
+789,2025-08-01,Meera Nair,Headphones,Electronics,Central,1,1811.06,271.38,Cash,0.2,2025-08
+790,2025-05-04,Meera Nair,Mixer Grinder,Home Appliances,West,7,15129.94,4463.61,Debit Card,0.15,2025-05
+791,2025-09-22,Vikram Reddy,Table Lamp,Furniture,Central,4,49572.54,13159.86,Credit Card,0.15,2025-09
+792,2025-06-15,Arjun Kumar,Office Chair,Furniture,Central,2,1597.53,376.48,Cash,0.2,2025-06
+793,2025-01-13,Rahul Verma,Table Lamp,Furniture,East,6,68533.32,16433.52,UPI,0.05,2025-01
+794,2025-05-21,Rohan Singh,Wireless Mouse,Electronics,East,1,6273.16,671.17,Debit Card,0.2,2025-05
+795,2025-04-03,Nisha Kapoor,Headphones,Electronics,North,8,81705.37,13973.57,Credit Card,0.0,2025-04
+796,2025-12-18,Aisha Khan,Vacuum Cleaner,Home Appliances,North,6,28341.52,6380.43,UPI,0.05,2025-12
+797,2025-06-25,Sanjay Das,Stapler,Office Supplies,Central,1,743.47,147.14,Credit Card,0.0,2025-06
+798,2025-04-21,Nisha Kapoor,Notebook,Office Supplies,South,4,358.15,49.74,UPI,0.05,2025-04
+799,2025-06-28,Vikram Reddy,Stapler,Office Supplies,West,8,5625.58,1300.37,UPI,0.05,2025-06
+800,2025-10-26,Aisha Khan,Pen Set,Office Supplies,North,4,2555.28,663.09,Net Banking,0.1,2025-10
+801,2025-07-16,Vikram Reddy,Mixer Grinder,Home Appliances,Central,6,18549.97,5393.99,Cash,0.0,2025-07
+802,2025-05-31,Kavya Shah,Stapler,Office Supplies,East,1,342.6,32.88,Credit Card,0.05,2025-05
+803,2025-06-10,Pooja Nair,Headphones,Electronics,North,6,45442.96,12620.59,Cash,0.1,2025-06
+804,2025-05-26,Sneha Gupta,Filing Cabinet,Furniture,West,4,22329.73,4605.92,Debit Card,0.0,2025-05
+805,2025-06-13,Aisha Khan,Desk,Furniture,East,1,9376.8,1684.19,Net Banking,0.0,2025-06
+806,2025-07-16,Rahul Verma,Filing Cabinet,Furniture,North,1,10090.41,1438.49,Net Banking,0.15,2025-07
+807,2025-09-28,Kavya Shah,Keyboard,Electronics,West,1,1168.85,175.07,UPI,0.1,2025-09
+808,2025-10-12,Aisha Khan,Stapler,Office Supplies,North,1,380.03,100.89,UPI,0.0,2025-10
+809,2025-04-25,Kavya Shah,Headphones,Electronics,Central,3,4870.82,483.98,UPI,0.05,2025-04
+810,2025-12-19,Rahul Verma,Keyboard,Electronics,East,1,1419.39,360.75,Credit Card,0.2,2025-12
+811,2025-03-12,Ananya Iyer,Electric Kettle,Home Appliances,Central,3,32785.85,7216.78,Net Banking,0.15,2025-03
+812,2025-05-04,Kavya Shah,Vacuum Cleaner,Home Appliances,Central,5,20126.3,4759.95,Credit Card,0.1,2025-05
+813,2025-12-04,Ananya Iyer,Office Chair,Furniture,East,2,3122.2,378.85,Credit Card,0.15,2025-12
+814,2025-10-30,Karthik Rao,Printer Paper,Office Supplies,Central,8,801.78,132.15,Net Banking,0.1,2025-10
+815,2025-04-14,Ananya Iyer,Mixer Grinder,Home Appliances,North,2,26277.18,2953.65,Credit Card,0.0,2025-04
+816,2025-01-09,Sneha Gupta,Mixer Grinder,Home Appliances,South,5,17991.1,1772.03,Credit Card,0.2,2025-01
+817,2025-07-23,Kabir Das,Ceiling Fan,Home Appliances,West,6,50873.99,6240.46,Credit Card,0.15,2025-07
+818,2025-11-01,Diya Patel,Marker Pack,Office Supplies,North,8,547.21,70.21,Net Banking,0.0,2025-11
+819,2025-05-17,Vikram Reddy,Office Chair,Furniture,West,2,27167.23,2778.85,Credit Card,0.15,2025-05
+820,2025-03-29,Priya Menon,Bookshelf,Furniture,South,5,23012.93,4254.79,Credit Card,0.2,2025-03
+821,2025-06-11,Meera Nair,Wireless Mouse,Electronics,East,3,11015.46,1690.78,UPI,0.15,2025-06
+822,2025-03-29,Aarav Sharma,USB Hub,Electronics,Central,6,69898.37,6286.58,Debit Card,0.0,2025-03
+823,2025-04-27,Vikram Reddy,Desk,Furniture,West,2,26328.52,7839.43,Debit Card,0.1,2025-04
+824,2025-07-06,Vikram Reddy,Electric Kettle,Home Appliances,Central,6,48932.64,9128.78,UPI,0.2,2025-07
+825,2025-03-17,Arjun Kumar,Mixer Grinder,Home Appliances,South,3,27157.57,4320.02,Cash,0.15,2025-03
+826,2025-11-24,Rahul Verma,Keyboard,Electronics,Central,8,85351.06,23502.17,Cash,0.1,2025-11
+827,2025-05-22,Kavya Shah,Pen Set,Office Supplies,East,1,571.46,116.96,UPI,0.15,2025-05
+828,2025-01-05,Priya Menon,Mixer Grinder,Home Appliances,North,8,65978.74,9685.81,Debit Card,0.05,2025-01
+829,2025-01-08,Aarav Sharma,Electric Kettle,Home Appliances,North,4,17249.04,2716.66,Debit Card,0.15,2025-01
+830,2025-03-12,Arjun Kumar,Printer Paper,Office Supplies,East,3,356.58,74.44,Credit Card,0.15,2025-03
+831,2025-01-17,Priya Menon,Toaster,Home Appliances,Central,4,58107.07,16064.71,Debit Card,0.0,2025-01
+832,2025-03-30,Priya Menon,Toaster,Home Appliances,Central,3,23290.89,3426.07,Cash,0.1,2025-03
+833,2025-10-07,Sneha Gupta,Table Lamp,Furniture,West,7,62099.28,11366.86,Cash,0.1,2025-10
+834,2025-07-30,Varun Kumar,Electric Kettle,Home Appliances,Central,1,8547.73,2163.08,Debit Card,0.1,2025-07
+835,2025-03-07,Diya Patel,Notebook,Office Supplies,North,7,2163.62,392.15,UPI,0.2,2025-03
+836,2025-05-19,Sanjay Das,Keyboard,Electronics,North,2,19904.62,4834.91,Credit Card,0.0,2025-05
+837,2025-09-22,Aarav Sharma,Filing Cabinet,Furniture,West,8,116603.28,27776.21,Net Banking,0.1,2025-09
+838,2025-12-19,Aarav Sharma,Office Chair,Furniture,Central,2,21251.88,2184.56,Cash,0.05,2025-12
+839,2025-07-20,Aisha Khan,Headphones,Electronics,West,5,20609.64,2828.87,Net Banking,0.2,2025-07
+840,2025-03-05,Nisha Kapoor,Mixer Grinder,Home Appliances,East,1,2513.67,311.89,Debit Card,0.2,2025-03
+841,2025-12-08,Sneha Gupta,USB Hub,Electronics,South,8,32125.95,5516.58,UPI,0.15,2025-12
+842,2025-05-26,Kavya Shah,Electric Kettle,Home Appliances,South,7,75449.14,13413.76,Cash,0.2,2025-05
+843,2025-08-23,Arjun Kumar,Notebook,Office Supplies,South,3,1001.92,166.26,Credit Card,0.2,2025-08
+844,2025-06-30,Nisha Kapoor,Stapler,Office Supplies,Central,3,671.3,109.31,Credit Card,0.15,2025-06
+845,2025-10-22,Meera Nair,Pen Set,Office Supplies,South,6,2880.36,258.9,UPI,0.0,2025-10
+846,2025-12-07,Meera Nair,Monitor,Electronics,West,8,32087.83,3311.3,Cash,0.05,2025-12
+847,2025-02-02,Aarav Sharma,USB Hub,Electronics,South,5,7265.79,1590.37,Debit Card,0.2,2025-02
+848,2025-02-25,Ishita Rao,Vacuum Cleaner,Home Appliances,South,3,10992.23,2521.03,Credit Card,0.15,2025-02
+849,2025-08-11,Sneha Gupta,Office Chair,Furniture,Central,1,12300.92,1957.12,Net Banking,0.0,2025-08
+850,2025-02-06,Pooja Nair,Pen Set,Office Supplies,South,8,4804.08,1038.0,UPI,0.1,2025-02
+851,2025-08-13,Aisha Khan,Vacuum Cleaner,Home Appliances,Central,2,3643.19,476.26,Debit Card,0.15,2025-08
+852,2025-01-12,Varun Kumar,Bookshelf,Furniture,South,5,31301.86,3019.09,Net Banking,0.1,2025-01
+853,2025-11-09,Diya Patel,Stapler,Office Supplies,East,1,430.86,96.39,Cash,0.1,2025-11
+854,2025-05-14,Arjun Kumar,Bookshelf,Furniture,Central,1,10209.9,1346.03,Net Banking,0.0,2025-05
+855,2025-12-26,Rohan Singh,Keyboard,Electronics,East,2,18278.3,3387.51,UPI,0.2,2025-12
+856,2025-02-23,Diya Patel,Monitor,Electronics,North,4,30319.72,2568.61,Credit Card,0.05,2025-02
+857,2025-10-01,Ananya Iyer,Electric Kettle,Home Appliances,West,8,46545.84,9351.05,UPI,0.15,2025-10
+858,2025-11-12,Pooja Nair,Printer Paper,Office Supplies,Central,4,853.56,110.94,UPI,0.0,2025-11
+859,2025-01-08,Ishita Rao,Office Chair,Furniture,East,2,13349.06,2992.14,Credit Card,0.2,2025-01
+860,2025-11-07,Ishita Rao,Vacuum Cleaner,Home Appliances,West,2,6558.86,1819.96,Debit Card,0.1,2025-11
+861,2025-07-07,Aisha Khan,Pen Set,Office Supplies,West,5,469.08,110.33,Debit Card,0.15,2025-07
+862,2025-02-10,Ishita Rao,Desk,Furniture,West,4,39181.84,3443.73,Cash,0.05,2025-02
+863,2025-02-28,Aisha Khan,Monitor,Electronics,West,1,3608.43,510.23,Cash,0.0,2025-02
+864,2025-01-10,Diya Patel,Vacuum Cleaner,Home Appliances,Central,8,54916.12,12371.97,Debit Card,0.0,2025-01
+865,2025-01-14,Diya Patel,Printer Paper,Office Supplies,North,4,2272.95,573.18,Net Banking,0.15,2025-01
+866,2025-07-18,Ishita Rao,Marker Pack,Office Supplies,South,8,4230.55,773.4,UPI,0.15,2025-07
+867,2025-05-24,Vikram Reddy,Notebook,Office Supplies,Central,4,1691.04,269.84,UPI,0.1,2025-05
+868,2025-03-05,Kavya Shah,Marker Pack,Office Supplies,West,6,2230.4,407.31,Net Banking,0.0,2025-03
+869,2025-04-22,Vikram Reddy,Electric Kettle,Home Appliances,East,2,3070.06,419.87,Cash,0.05,2025-04
+870,2025-03-07,Karthik Rao,Desk,Furniture,Central,3,34436.05,7940.16,Debit Card,0.05,2025-03
+871,2025-01-22,Aisha Khan,Office Chair,Furniture,South,5,4308.93,1025.66,Debit Card,0.2,2025-01
+872,2025-02-25,Sneha Gupta,USB Hub,Electronics,East,8,12250.88,1172.49,Credit Card,0.15,2025-02
+873,2025-01-13,Meera Nair,Marker Pack,Office Supplies,East,6,2872.93,622.91,UPI,0.1,2025-01
+874,2025-05-29,Kavya Shah,Filing Cabinet,Furniture,South,1,3549.96,895.88,Cash,0.2,2025-05
+875,2025-10-26,Varun Kumar,Wireless Mouse,Electronics,Central,7,61645.74,12599.68,Cash,0.05,2025-10
+876,2025-10-03,Priya Menon,USB Hub,Electronics,South,1,7107.59,1875.85,Debit Card,0.05,2025-10
+877,2025-05-05,Kavya Shah,Pen Set,Office Supplies,Central,8,3832.93,611.79,Net Banking,0.15,2025-05
+878,2025-02-09,Ishita Rao,Stapler,Office Supplies,West,4,1779.89,504.88,Net Banking,0.05,2025-02
+879,2025-12-07,Varun Kumar,Filing Cabinet,Furniture,West,5,26700.14,7911.64,Credit Card,0.2,2025-12
+880,2025-04-03,Diya Patel,Electric Kettle,Home Appliances,West,3,42002.37,4528.17,UPI,0.0,2025-04
+881,2025-12-20,Pooja Nair,Office Chair,Furniture,South,3,28226.76,4756.49,Debit Card,0.05,2025-12
+882,2025-03-02,Karthik Rao,Printer Paper,Office Supplies,West,2,1018.02,285.4,Debit Card,0.15,2025-03
+883,2025-09-02,Karthik Rao,Desk,Furniture,South,2,1587.6,259.51,Net Banking,0.15,2025-09
+884,2025-10-29,Sneha Gupta,Notebook,Office Supplies,East,4,1486.02,285.03,Debit Card,0.2,2025-10
+885,2025-07-16,Varun Kumar,Pen Set,Office Supplies,Central,3,1809.06,351.34,Debit Card,0.15,2025-07
+886,2025-02-20,Vikram Reddy,Printer Paper,Office Supplies,Central,3,993.51,284.76,UPI,0.1,2025-02
+887,2025-04-29,Pooja Nair,Pen Set,Office Supplies,Central,2,1222.49,355.95,Credit Card,0.0,2025-04
+888,2025-01-04,Karthik Rao,Electric Kettle,Home Appliances,East,6,53610.62,5777.04,UPI,0.2,2025-01
+889,2025-12-28,Arjun Kumar,Monitor,Electronics,South,7,43207.07,12662.12,UPI,0.0,2025-12
+890,2025-06-17,Diya Patel,Filing Cabinet,Furniture,West,6,62892.35,17377.15,UPI,0.1,2025-06
+891,2025-12-28,Vikram Reddy,Pen Set,Office Supplies,West,1,208.38,47.54,Credit Card,0.05,2025-12
+892,2025-09-06,Arjun Kumar,Table Lamp,Furniture,West,5,55660.93,4492.03,Net Banking,0.05,2025-09
+893,2025-11-09,Meera Nair,Desk,Furniture,East,1,4792.38,893.93,Credit Card,0.1,2025-11
+894,2025-05-30,Karthik Rao,Vacuum Cleaner,Home Appliances,East,7,24133.46,4158.45,Credit Card,0.1,2025-05
+895,2025-12-06,Nisha Kapoor,Electric Kettle,Home Appliances,West,3,30399.95,7606.37,Net Banking,0.05,2025-12
+896,2025-07-30,Vikram Reddy,Office Chair,Furniture,East,5,17999.3,4496.15,Cash,0.2,2025-07
+897,2025-07-20,Sneha Gupta,Vacuum Cleaner,Home Appliances,South,7,26816.71,3965.45,Net Banking,0.0,2025-07
+898,2025-03-27,Aditya Joshi,Office Chair,Furniture,East,6,51428.39,5135.41,Net Banking,0.15,2025-03
+899,2025-02-02,Meera Nair,USB Hub,Electronics,East,4,17723.67,2549.39,Debit Card,0.05,2025-02
+900,2025-07-31,Nisha Kapoor,Filing Cabinet,Furniture,North,4,5681.96,1081.45,Credit Card,0.0,2025-07
+901,2025-05-25,Rohan Singh,Notebook,Office Supplies,East,4,190.43,42.69,UPI,0.15,2025-05
+902,2025-02-09,Rahul Verma,USB Hub,Electronics,South,7,5122.41,1239.07,Net Banking,0.0,2025-02
+903,2025-06-09,Priya Menon,Stapler,Office Supplies,West,1,85.4,15.69,UPI,0.2,2025-06
+904,2025-04-24,Rahul Verma,Ceiling Fan,Home Appliances,East,5,20989.9,6265.36,Net Banking,0.0,2025-04
+905,2025-02-25,Arjun Kumar,Mixer Grinder,Home Appliances,North,1,7877.78,1206.37,Net Banking,0.1,2025-02
+906,2025-03-28,Diya Patel,Table Lamp,Furniture,West,4,24751.86,6121.83,Debit Card,0.2,2025-03
+907,2025-07-30,Pooja Nair,Printer Paper,Office Supplies,West,3,1325.76,307.43,Net Banking,0.1,2025-07
+908,2025-09-13,Sneha Gupta,Pen Set,Office Supplies,North,6,2743.21,775.43,Cash,0.0,2025-09
+909,2025-03-07,Sanjay Das,Wireless Mouse,Electronics,West,2,4099.15,774.5,Credit Card,0.15,2025-03
+910,2025-10-08,Aisha Khan,Vacuum Cleaner,Home Appliances,East,1,12495.75,2435.99,Net Banking,0.1,2025-10
+911,2025-11-29,Nisha Kapoor,Desk,Furniture,West,5,17266.98,3677.76,Credit Card,0.2,2025-11
+912,2025-06-19,Kabir Das,Desk,Furniture,South,8,63683.28,9463.65,UPI,0.0,2025-06
+913,2025-10-03,Kavya Shah,Toaster,Home Appliances,North,2,9138.36,2506.98,Credit Card,0.2,2025-10
+914,2025-05-21,Rohan Singh,Stapler,Office Supplies,North,5,3559.74,345.45,Credit Card,0.05,2025-05
+915,2025-05-24,Varun Kumar,Bookshelf,Furniture,Central,2,15654.18,3910.97,Debit Card,0.2,2025-05
+916,2025-11-12,Meera Nair,Mixer Grinder,Home Appliances,West,3,33582.06,3768.85,UPI,0.2,2025-11
+917,2025-06-15,Ishita Rao,Headphones,Electronics,Central,3,15323.06,3787.89,Cash,0.2,2025-06
+918,2025-07-13,Vikram Reddy,Vacuum Cleaner,Home Appliances,South,6,75986.61,22049.74,Cash,0.05,2025-07
+919,2025-10-14,Karthik Rao,Vacuum Cleaner,Home Appliances,East,5,28394.9,7682.25,Cash,0.0,2025-10
+920,2025-04-20,Varun Kumar,Table Lamp,Furniture,East,6,65564.21,8056.23,Debit Card,0.2,2025-04
+921,2025-02-18,Vikram Reddy,Printer Paper,Office Supplies,East,1,241.71,72.29,UPI,0.0,2025-02
+922,2025-10-20,Aarav Sharma,Monitor,Electronics,Central,8,49107.64,4341.24,Credit Card,0.0,2025-10
+923,2025-12-28,Pooja Nair,Desk,Furniture,East,2,30695.63,4577.7,Credit Card,0.0,2025-12
+924,2025-12-02,Rahul Verma,Keyboard,Electronics,West,6,58449.44,11315.51,UPI,0.1,2025-12
+925,2025-02-03,Sneha Gupta,Filing Cabinet,Furniture,South,3,6396.14,1480.82,UPI,0.05,2025-02
+926,2025-06-09,Arjun Kumar,Marker Pack,Office Supplies,South,6,3436.39,341.56,UPI,0.15,2025-06
+927,2025-04-06,Ishita Rao,Marker Pack,Office Supplies,East,1,197.49,53.91,Credit Card,0.0,2025-04
+928,2025-03-09,Vikram Reddy,Notebook,Office Supplies,South,7,918.55,242.28,Credit Card,0.05,2025-03
+929,2025-06-01,Meera Nair,Stapler,Office Supplies,North,5,1239.93,221.86,Net Banking,0.2,2025-06
+930,2025-07-17,Sanjay Das,Filing Cabinet,Furniture,Central,4,29744.2,3737.01,Debit Card,0.1,2025-07
+931,2025-02-16,Karthik Rao,Bookshelf,Furniture,Central,4,5095.45,940.35,Debit Card,0.05,2025-02
+932,2025-07-10,Aditya Joshi,Ceiling Fan,Home Appliances,East,1,12905.41,2228.89,UPI,0.05,2025-07
+933,2025-04-06,Sneha Gupta,Printer Paper,Office Supplies,West,3,119.2,25.1,Cash,0.15,2025-04
+934,2025-05-05,Sanjay Das,Printer Paper,Office Supplies,North,6,347.13,86.05,Cash,0.05,2025-05
+935,2025-08-07,Sanjay Das,Marker Pack,Office Supplies,South,7,885.45,258.86,Net Banking,0.2,2025-08
+936,2025-03-13,Karthik Rao,Bookshelf,Furniture,North,1,5201.57,869.28,Credit Card,0.15,2025-03
+937,2025-04-13,Pooja Nair,Bookshelf,Furniture,East,5,23096.2,2630.9,UPI,0.05,2025-04
+938,2025-09-02,Ishita Rao,Bookshelf,Furniture,North,2,21441.63,5636.93,Cash,0.15,2025-09
+939,2025-03-07,Pooja Nair,Pen Set,Office Supplies,North,7,3934.37,831.44,Debit Card,0.15,2025-03
+940,2025-09-08,Rahul Verma,Wireless Mouse,Electronics,North,3,22392.5,4743.12,Credit Card,0.2,2025-09
+941,2025-03-12,Priya Menon,Mixer Grinder,Home Appliances,West,1,8544.91,966.98,Cash,0.15,2025-03
+942,2025-01-18,Ananya Iyer,Stapler,Office Supplies,West,3,2017.08,315.03,UPI,0.0,2025-01
+943,2025-03-24,Priya Menon,Pen Set,Office Supplies,West,7,3173.96,792.54,Debit Card,0.15,2025-03
+944,2025-11-21,Meera Nair,USB Hub,Electronics,West,8,45170.7,4723.4,Net Banking,0.1,2025-11
+945,2025-07-16,Karthik Rao,Wireless Mouse,Electronics,West,1,3501.46,840.62,UPI,0.2,2025-07
+946,2025-08-26,Aditya Joshi,Notebook,Office Supplies,East,2,123.4,16.72,UPI,0.1,2025-08
+947,2025-10-05,Diya Patel,Pen Set,Office Supplies,Central,5,1119.87,117.11,Cash,0.2,2025-10
+948,2025-05-08,Aisha Khan,Office Chair,Furniture,South,2,5918.18,1738.81,Net Banking,0.1,2025-05
+949,2025-10-19,Arjun Kumar,Electric Kettle,Home Appliances,East,2,22100.97,3625.02,Debit Card,0.0,2025-10
+950,2025-08-05,Kabir Das,Electric Kettle,Home Appliances,Central,3,33980.88,9933.81,Debit Card,0.15,2025-08
+951,2025-06-05,Diya Patel,Office Chair,Furniture,Central,6,25659.12,3615.57,Cash,0.05,2025-06
+952,2025-04-03,Aditya Joshi,Printer Paper,Office Supplies,North,1,314.13,57.09,Credit Card,0.1,2025-04
+953,2025-04-26,Aisha Khan,Keyboard,Electronics,East,4,3944.98,680.78,Net Banking,0.2,2025-04
+954,2025-07-19,Meera Nair,Ceiling Fan,Home Appliances,West,1,2439.87,308.25,Debit Card,0.15,2025-07
+955,2025-07-26,Priya Menon,USB Hub,Electronics,East,2,12417.46,2001.97,Cash,0.2,2025-07
+956,2025-12-12,Priya Menon,Electric Kettle,Home Appliances,Central,3,20612.67,5056.4,Cash,0.0,2025-12
+957,2025-05-01,Varun Kumar,Ceiling Fan,Home Appliances,East,3,18123.78,5405.76,Credit Card,0.05,2025-05
+958,2025-03-23,Aditya Joshi,Ceiling Fan,Home Appliances,Central,7,29534.27,6457.98,Net Banking,0.1,2025-03
+959,2025-09-30,Aarav Sharma,Mixer Grinder,Home Appliances,Central,7,47396.01,7963.1,Debit Card,0.05,2025-09
+960,2025-08-26,Rohan Singh,Office Chair,Furniture,Central,7,55939.23,12091.42,Net Banking,0.0,2025-08
+961,2025-09-15,Kavya Shah,USB Hub,Electronics,North,7,67670.09,15602.01,Net Banking,0.15,2025-09
+962,2025-12-01,Kabir Das,Ceiling Fan,Home Appliances,East,4,50188.49,9228.52,Credit Card,0.05,2025-12
+963,2025-05-31,Karthik Rao,Headphones,Electronics,Central,4,27141.22,6928.77,UPI,0.05,2025-05
+964,2025-11-06,Nisha Kapoor,Pen Set,Office Supplies,West,4,120.02,32.5,UPI,0.15,2025-11
+965,2025-08-02,Diya Patel,Marker Pack,Office Supplies,East,2,1345.87,250.03,Cash,0.15,2025-08
+966,2025-01-21,Ananya Iyer,Stapler,Office Supplies,South,8,911.41,224.01,Debit Card,0.2,2025-01
+967,2025-07-31,Nisha Kapoor,Pen Set,Office Supplies,South,4,419.15,75.79,Debit Card,0.0,2025-07
+968,2025-06-25,Priya Menon,Stapler,Office Supplies,North,6,2664.97,299.98,Credit Card,0.05,2025-06
+969,2025-07-09,Rohan Singh,Printer Paper,Office Supplies,South,5,2201.92,502.3,Credit Card,0.15,2025-07
+970,2025-11-08,Kavya Shah,Stapler,Office Supplies,Central,5,771.92,63.8,Net Banking,0.2,2025-11
+971,2025-07-27,Nisha Kapoor,Ceiling Fan,Home Appliances,South,3,18877.59,3064.96,Net Banking,0.2,2025-07
+972,2025-09-04,Aisha Khan,Table Lamp,Furniture,North,7,113631.94,12842.62,Credit Card,0.05,2025-09
+973,2025-07-02,Kavya Shah,Vacuum Cleaner,Home Appliances,North,1,7785.15,1892.59,Cash,0.05,2025-07
+974,2025-11-17,Diya Patel,Keyboard,Electronics,West,2,7243.89,2126.05,Net Banking,0.0,2025-11
+975,2025-09-25,Karthik Rao,Desk,Furniture,South,5,18725.34,4339.04,UPI,0.05,2025-09
+976,2025-11-08,Diya Patel,Marker Pack,Office Supplies,South,5,3180.76,620.13,Credit Card,0.05,2025-11
+977,2025-05-05,Karthik Rao,Vacuum Cleaner,Home Appliances,North,2,18553.22,3436.53,Cash,0.05,2025-05
+978,2025-04-12,Karthik Rao,USB Hub,Electronics,South,4,29521.51,7037.81,Net Banking,0.0,2025-04
+979,2025-11-22,Priya Menon,Electric Kettle,Home Appliances,East,5,12897.62,2403.1,Debit Card,0.2,2025-11
+980,2025-09-30,Aditya Joshi,Bookshelf,Furniture,Central,5,44900.19,8408.36,Cash,0.05,2025-09
+981,2025-09-11,Pooja Nair,Desk,Furniture,South,2,22275.34,4908.02,Credit Card,0.1,2025-09
+982,2025-02-25,Kabir Das,Desk,Furniture,Central,5,28369.22,8058.6,Credit Card,0.1,2025-02
+983,2025-06-15,Aisha Khan,Desk,Furniture,West,7,86579.06,25614.76,Debit Card,0.2,2025-06
+984,2025-04-28,Sneha Gupta,Stapler,Office Supplies,Central,5,2653.05,474.73,Cash,0.1,2025-04
+985,2025-08-02,Kabir Das,Monitor,Electronics,South,1,10475.84,882.96,Debit Card,0.1,2025-08
+986,2025-05-31,Karthik Rao,Notebook,Office Supplies,East,6,2620.36,565.64,UPI,0.05,2025-05
+987,2025-02-08,Rahul Verma,Desk,Furniture,West,6,101962.2,25681.23,Credit Card,0.0,2025-02
+988,2025-05-24,Rohan Singh,Electric Kettle,Home Appliances,North,2,12537.32,1309.23,Debit Card,0.1,2025-05
+989,2025-07-31,Vikram Reddy,Desk,Furniture,Central,5,41854.34,10372.06,Net Banking,0.2,2025-07
+990,2025-05-30,Karthik Rao,Wireless Mouse,Electronics,South,2,18924.01,5282.12,Credit Card,0.1,2025-05
+991,2025-06-14,Aarav Sharma,Mixer Grinder,Home Appliances,South,8,28186.04,6891.01,UPI,0.2,2025-06
+992,2025-11-25,Varun Kumar,Vacuum Cleaner,Home Appliances,West,7,8747.73,1418.57,UPI,0.2,2025-11
+993,2025-09-16,Ananya Iyer,Marker Pack,Office Supplies,Central,8,653.39,192.31,Credit Card,0.0,2025-09
+994,2025-09-20,Karthik Rao,USB Hub,Electronics,West,8,51104.46,13282.37,Credit Card,0.15,2025-09
+995,2025-11-30,Rahul Verma,Notebook,Office Supplies,Central,3,1112.67,306.73,Debit Card,0.15,2025-11
+996,2025-01-04,Kabir Das,Electric Kettle,Home Appliances,Central,1,3498.6,689.64,Debit Card,0.1,2025-01
+997,2025-10-23,Pooja Nair,Desk,Furniture,East,3,11769.87,2959.91,UPI,0.0,2025-10
+998,2025-06-17,Aarav Sharma,Pen Set,Office Supplies,South,4,3013.68,753.17,Cash,0.05,2025-06
+999,2025-03-05,Kabir Das,Electric Kettle,Home Appliances,West,8,9545.59,1601.93,Net Banking,0.15,2025-03
+1000,2025-03-05,Aditya Joshi,Wireless Mouse,Electronics,West,2,4271.68,1046.26,Credit Card,0.1,2025-03
