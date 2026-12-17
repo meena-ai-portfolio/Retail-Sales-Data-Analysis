@@ -111,8 +111,7 @@ The dataset contains 1,000 sales records with 11 columns, including:
 \## Dashboard Preview
 
 
-
-!\[Retail Sales Dashboard](retail\_sales\_dashboard.png)
+![Retail Sales Dashboard](retail_sales_dashboard.png)
 
 
 
